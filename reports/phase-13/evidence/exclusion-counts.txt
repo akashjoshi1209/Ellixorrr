@@ -1,0 +1,11 @@
+﻿EXCLUSION_COUNTS
+STATUS_ENTRIES_TOTAL: 372
+RELEASE_MANIFEST_ENTRIES_PRESENT_IN_STATUS: 68
+EXCLUDED_STATUS_ENTRIES: 304
+198 Generated evidence; not release source
+ 85 Historical report; not release source
+ 17 Not in selective release manifest; generated/local/historical only
+  2 Local visual QA tooling; not release source
+  1 Local verification tooling; not required for app runtime
+  1 Temporary Python cache
+

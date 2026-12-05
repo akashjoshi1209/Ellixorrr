@@ -1,0 +1,3382 @@
+{
+  "base_url": "http://localhost:3000",
+  "viewport_captures": [
+    {
+      "viewport": "360",
+      "width": 360,
+      "height": 800,
+      "top": "reports/visual-transformation/baseline/home-en-360-top.png",
+      "full": "reports/visual-transformation/baseline/home-en-360-full.png",
+      "console_errors": [],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/mr?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "Earn more.\nRun simpler.",
+      "h1FontSize": "48px",
+      "h1LineHeight": "45.6px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 9971,
+      "innerWidth": 360,
+      "scrollWidth": 360,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 65,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "viewport": "390",
+      "width": 390,
+      "height": 844,
+      "top": "reports/visual-transformation/baseline/home-en-390-top.png",
+      "full": "reports/visual-transformation/baseline/home-en-390-full.png",
+      "console_errors": [],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/hi?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "Earn more.\nRun simpler.",
+      "h1FontSize": "48px",
+      "h1LineHeight": "45.6px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 9917,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 65,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "viewport": "430",
+      "width": 430,
+      "height": 932,
+      "top": "reports/visual-transformation/baseline/home-en-430-top.png",
+      "full": "reports/visual-transformation/baseline/home-en-430-full.png",
+      "console_errors": [],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/hi?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "Earn more.\nRun simpler.",
+      "h1FontSize": "48px",
+      "h1LineHeight": "45.6px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 9826,
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 65,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "viewport": "768",
+      "width": 768,
+      "height": 1024,
+      "top": "reports/visual-transformation/baseline/home-en-768-top.png",
+      "full": "reports/visual-transformation/baseline/home-en-768-full.png",
+      "console_errors": [],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/mr?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "Earn more.\nRun simpler.",
+      "h1FontSize": "72.96px",
+      "h1LineHeight": "69.312px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 7675,
+      "innerWidth": 768,
+      "scrollWidth": 810,
+      "horizontalOverflow": true,
+      "overflowingElements": [
+        {
+          "tag": "span",
+          "id": null,
+          "cls": "",
+          "right": 810
+        }
+      ],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 81,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "viewport": "1024",
+      "width": 1024,
+      "height": 768,
+      "top": "reports/visual-transformation/baseline/home-en-1024-top.png",
+      "full": "reports/visual-transformation/baseline/home-en-1024-full.png",
+      "console_errors": [],
+      "failed_requests": [],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "Earn more.\nRun simpler.",
+      "h1FontSize": "97.28px",
+      "h1LineHeight": "92.416px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 7278,
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 81,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "viewport": "1440",
+      "width": 1440,
+      "height": 900,
+      "top": "reports/visual-transformation/baseline/home-en-1440-top.png",
+      "full": "reports/visual-transformation/baseline/home-en-1440-full.png",
+      "console_errors": [],
+      "failed_requests": [],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "Earn more.\nRun simpler.",
+      "h1FontSize": "136px",
+      "h1LineHeight": "129.2px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 7371,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 81,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "viewport": "1920",
+      "width": 1920,
+      "height": 1080,
+      "top": "reports/visual-transformation/baseline/home-en-1920-top.png",
+      "full": "reports/visual-transformation/baseline/home-en-1920-full.png",
+      "console_errors": [],
+      "failed_requests": [],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "Earn more.\nRun simpler.",
+      "h1FontSize": "136px",
+      "h1LineHeight": "129.2px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 7543,
+      "innerWidth": 1920,
+      "scrollWidth": 1920,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 81,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    }
+  ],
+  "route_captures": [
+    {
+      "route": "home-en",
+      "path": "/en",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/home-en-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/home-en-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/mr?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=gwpf4QcBwP8g6gms",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=dPEwzD9hSUOr9oJv",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "Earn more.\nRun simpler.",
+      "h1FontSize": "48px",
+      "h1LineHeight": "45.6px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 9917,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 65,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "route": "home-hi",
+      "path": "/hi",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/home-hi-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/home-hi-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/mr?_rsc=gwpf4QcBwP8g6gms",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=dPEwzD9hSUOr9oJv",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — वेबसाइटें, एप्लिकेशन, ऑटोमेशन और कस्टम समाधान",
+      "h1": "ज़्यादा कमाएँ।\nआसान चलाएँ।",
+      "h1FontSize": "48px",
+      "h1LineHeight": "45.6px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 9500,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 65,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "route": "home-mr",
+      "path": "/mr",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/home-mr-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/home-mr-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/hi?_rsc=dPEwzD9hSUOr9oJv",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — वेबसाइट्स, अ‍ॅप्लिकेशन्स, ऑटोमेशन आणि कस्टम सोल्यूशन्स",
+      "h1": "अधिक कमवा.\nसोप्या पद्धतीने चलवा.",
+      "h1FontSize": "48px",
+      "h1LineHeight": "45.6px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 9468,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 65,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "route": "auth-login",
+      "path": "/en/auth/login",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/auth-login-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/auth-login-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1793,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 65,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "auth-register",
+      "path": "/en/auth/register",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/auth-register-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/auth-register-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1793,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 65,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "auth-forgot",
+      "path": "/en/auth/forgot-password",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/auth-forgot-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/auth-forgot-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1793,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 65,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "auth-reset",
+      "path": "/en/auth/reset-password",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/auth-reset-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/auth-reset-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1793,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 65,
+      "links": 24,
+      "buttons": 1,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "dashboard-anon",
+      "path": "/en/dashboard",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/dashboard-anon-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/dashboard-anon-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1793,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 65,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "admin-anon",
+      "path": "/en/admin",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/admin-anon-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/admin-anon-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1793,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 65,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "not-found",
+      "path": "/en/does-not-exist",
+      "device": "mobile",
+      "top": "reports/visual-transformation/baseline/not-found-mobile-top.png",
+      "full": "reports/visual-transformation/baseline/not-found-mobile-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 404,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "This page doesn't exist.",
+      "h1FontSize": "30.4px",
+      "h1LineHeight": "31.616px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 1540,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [],
+      "headerHeight": 65,
+      "links": 23,
+      "buttons": 1,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "home-en",
+      "path": "/en",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/home-en-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/home-en-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "Earn more.\nRun simpler.",
+      "h1FontSize": "136px",
+      "h1LineHeight": "129.2px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 7371,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 81,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "route": "home-hi",
+      "path": "/hi",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/home-hi-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/home-hi-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — वेबसाइटें, एप्लिकेशन, ऑटोमेशन और कस्टम समाधान",
+      "h1": "ज़्यादा कमाएँ।\nआसान चलाएँ।",
+      "h1FontSize": "136px",
+      "h1LineHeight": "129.2px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 7214,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 81,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "route": "home-mr",
+      "path": "/mr",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/home-mr-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/home-mr-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — वेबसाइट्स, अ‍ॅप्लिकेशन्स, ऑटोमेशन आणि कस्टम सोल्यूशन्स",
+      "h1": "अधिक कमवा.\nसोप्या पद्धतीने चलवा.",
+      "h1FontSize": "136px",
+      "h1LineHeight": "129.2px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 7260,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "home",
+        "about",
+        "services",
+        "why",
+        "process",
+        "work",
+        "contact"
+      ],
+      "headerHeight": 81,
+      "links": 27,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 1
+    },
+    {
+      "route": "auth-login",
+      "path": "/en/auth/login",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/auth-login-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/auth-login-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1336,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 81,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "auth-register",
+      "path": "/en/auth/register",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/auth-register-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/auth-register-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=3ILJsOJUVt3bRSZs",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=x_hfuMHIPMt2feoz",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1336,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 81,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "auth-forgot",
+      "path": "/en/auth/forgot-password",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/auth-forgot-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/auth-forgot-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=p4LF7myJdELpfRN-",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=vKCiPQcYA_o_0QV8",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1336,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 81,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "auth-reset",
+      "path": "/en/auth/reset-password",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/auth-reset-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/auth-reset-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/hi?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=5XuXxkaRR-9L4qV6",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/login?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/forgot-password?_rsc=v3NRG_QBqEWx9fDB",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1336,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 81,
+      "links": 24,
+      "buttons": 1,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "dashboard-anon",
+      "path": "/en/dashboard",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/dashboard-anon-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/dashboard-anon-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1336,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 81,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "admin-anon",
+      "path": "/en/admin",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/admin-anon-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/admin-anon-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/hi?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=QSWzf4vVDtnXa9Gd",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en/auth/register?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=ahHxT9o5U3dnm3Bk",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": null,
+      "h1FontSize": null,
+      "h1LineHeight": null,
+      "h1FontFamily": null,
+      "bodyHeight": 1336,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [
+        "(unnamed)"
+      ],
+      "headerHeight": 81,
+      "links": 23,
+      "buttons": 2,
+      "images": 2,
+      "canvases": 0
+    },
+    {
+      "route": "not-found",
+      "path": "/en/does-not-exist",
+      "device": "desktop",
+      "top": "reports/visual-transformation/baseline/not-found-desktop-top.png",
+      "full": "reports/visual-transformation/baseline/not-found-desktop-full.png",
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/en?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=PNlAnIGTfNdO32zU",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/mr?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/en?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=KCYBvuCFoc1fv4WM",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 404,
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "h1": "This page doesn't exist.",
+      "h1FontSize": "60px",
+      "h1LineHeight": "62.4px",
+      "h1FontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "bodyHeight": 1066,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowingElements": [],
+      "sections": [],
+      "headerHeight": 81,
+      "links": 23,
+      "buttons": 1,
+      "images": 2,
+      "canvases": 0
+    }
+  ],
+  "sections": [
+    {
+      "section": "home",
+      "found": true,
+      "screenshot": "reports/visual-transformation/baseline/section-home-1440.png",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 934.9375
+      }
+    },
+    {
+      "section": "about",
+      "found": true,
+      "screenshot": "reports/visual-transformation/baseline/section-about-1440.png",
+      "box": {
+        "x": 0,
+        "y": 149.9375,
+        "width": 1440,
+        "height": 600
+      }
+    },
+    {
+      "section": "services",
+      "found": true,
+      "screenshot": "reports/visual-transformation/baseline/section-services-1440.png",
+      "box": {
+        "x": 0,
+        "y": -0.0625,
+        "width": 1440,
+        "height": 1010.203125
+      }
+    },
+    {
+      "section": "why",
+      "found": true,
+      "screenshot": "reports/visual-transformation/baseline/section-why-1440.png",
+      "box": {
+        "x": 0,
+        "y": -23.859375,
+        "width": 1440,
+        "height": 947.34375
+      }
+    },
+    {
+      "section": "process",
+      "found": true,
+      "screenshot": "reports/visual-transformation/baseline/section-process-1440.png",
+      "box": {
+        "x": 0,
+        "y": -107.515625,
+        "width": 1440,
+        "height": 1114.4375
+      }
+    },
+    {
+      "section": "work",
+      "found": true,
+      "screenshot": "reports/visual-transformation/baseline/section-work-1440.png",
+      "box": {
+        "x": 0,
+        "y": -37.078125,
+        "width": 1440,
+        "height": 973.890625
+      }
+    },
+    {
+      "section": "contact",
+      "found": true,
+      "screenshot": "reports/visual-transformation/baseline/section-contact-1440.png",
+      "box": {
+        "x": 0,
+        "y": -228.1875,
+        "width": 1440,
+        "height": 1354.578125
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "name": "mobile drawer opens",
+      "visible": true,
+      "screenshot": "reports/visual-transformation/baseline/mobile-drawer-390.png",
+      "console_errors": [],
+      "failed_requests": [
+        {
+          "url": "http://localhost:3000/mr?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://localhost:3000/hi?_rsc=1vwYfVB7_E9t4fEj",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "status": 200
+    },
+    {
+      "name": "mobile drawer closes on Escape",
+      "count": 0
+    }
+  ]
+}

@@ -88,6 +88,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir="ltr" className="h-full">
       <body className="flex min-h-full flex-col">
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-bone focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-charcoal">Skip to main content</a>
         {gtmId && <GoogleTagManager gtmId={gtmId} />}
         {/* Structured data — only facts defined by the brief; no invented
             address, phone, rating or awards until real ones exist.

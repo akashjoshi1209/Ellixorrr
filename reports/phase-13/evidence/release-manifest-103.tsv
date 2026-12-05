@@ -1,0 +1,105 @@
+﻿INDEX	PATH	GROUP	CLASSIFICATION	CATEGORY	GIT_STATUS	PHASE6_INCLUSION
+1	.env.example	G6_de_duplication_corrections	Development-only file	sensitive/excluded files (placeholder-only, authorized inclusion)	untracked	Required contract, placeholders only
+2	.gitignore	G1_modified_tracked	Build configuration	build/deployment config	modified tracked	Required
+3	.prettierrc.json	G5_missing_29	Build configuration	build/deployment config	clean tracked (ignored or generated)	Required
+4	docs/phase4-stage1-report.md	G1_modified_tracked	Documentation	required docs	modified tracked	Required for handoff
+5	eslint.config.mjs	G5_missing_29	Build configuration	build/deployment config	clean tracked (ignored or generated)	Required
+6	next.config.ts	G5_missing_29	Build configuration	build/deployment config	clean tracked (ignored or generated)	Required
+7	next-env.d.ts	G6_de_duplication_corrections	Build configuration	build/deployment config	ignored/untracked	Required
+8	pnpm-workspace.yaml	G5_missing_29	Build configuration	build/deployment config	clean tracked (ignored or generated)	Required
+9	public/llms.txt	G1_modified_tracked	Static assets	public assets	modified tracked	Required
+10	README.md	G1_modified_tracked	Documentation	required docs	modified tracked	Required for handoff
+11	reports/FINAL_SEO_AEO_GEO_IMPLEMENTATION_REPORT.md	G1_modified_tracked	Reports	historical reports	modified tracked	Evidence only
+12	reports/PHASE_4_AEO_GEO_REPORT.md	G1_modified_tracked	Reports	historical reports	modified tracked	Evidence only
+13	reports/STAGE_2D_REPORT.md	G1_modified_tracked	Reports	historical reports	modified tracked	Evidence only
+14	src/actions/admin.ts	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+15	src/actions/auth.ts	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+16	src/app/[locale]/[...rest]/page.tsx	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+17	src/app/[locale]/admin/customers/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+18	src/app/[locale]/admin/enquiries/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+19	src/app/[locale]/admin/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+20	src/app/[locale]/admin/projects/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+21	src/app/[locale]/auth/forgot-password/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+22	src/app/[locale]/auth/login/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+23	src/app/[locale]/auth/register/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+24	src/app/[locale]/auth/reset-password/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+25	src/app/[locale]/auth/reset-password/ResetPasswordSession.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+26	src/app/[locale]/dashboard/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+27	src/app/[locale]/dashboard/profile/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+28	src/app/[locale]/dashboard/projects/[id]/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+29	src/app/[locale]/dashboard/projects/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+30	src/app/[locale]/layout.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+31	src/app/[locale]/not-found.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+32	src/app/[locale]/page.tsx	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+33	src/app/apple-icon.png	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+34	src/app/favicon.ico	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+35	src/app/globals.css	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+36	src/app/icon.png	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+37	src/app/icon.svg	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+38	src/app/robots.ts	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+39	src/app/sitemap.ts	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+40	src/components/brand/Logo.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+41	src/components/motion/HeroEntrance.tsx	G5_missing_29	Application components	required app source	clean tracked (ignored or generated)	Required
+42	src/components/motion/MotionProvider.tsx	G5_missing_29	Application components	required app source	clean tracked (ignored or generated)	Required
+43	src/components/motion/ParallaxLayer.tsx	G5_missing_29	Application components	required app source	clean tracked (ignored or generated)	Required
+44	src/components/motion/Reveal.tsx	G5_missing_29	Application components	required app source	clean tracked (ignored or generated)	Required
+45	src/components/motion/usePrefersReducedMotion.ts	G5_missing_29	Application components	required app source	clean tracked (ignored or generated)	Required
+46	src/components/nav/LanguageSwitcher.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+47	src/components/nav/SiteHeader.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+48	src/components/portals/PortalChrome.tsx	G2_runtime_critical_untracked	Application components	required app source	untracked	Required
+49	src/components/sections/BrandIntro.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+50	src/components/sections/ContactCTA.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+51	src/components/sections/Hero.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+52	src/components/sections/Process.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+53	src/components/sections/SectionShell.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+54	src/components/sections/Services.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+55	src/components/sections/SiteFooter.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+56	src/components/sections/WhyEllixorrr.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+57	src/components/sections/Work.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+58	src/components/threeui/EmeraldHorizonBackground.tsx	G5_missing_29	Application components	required app source	clean tracked (ignored or generated)	Required
+59	src/components/threeui/EmeraldHorizonField.tsx	G5_missing_29	Application components	required app source	clean tracked (ignored or generated)	Required
+60	src/components/threeui/emeraldHorizonShaders.ts	G5_missing_29	Application components	required app source	clean tracked (ignored or generated)	Required
+61	src/components/ui/AuthShell.tsx	G2_runtime_critical_untracked	Application components	required app source	untracked	Required
+62	src/components/ui/FeedbackBanner.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+63	src/components/ui/SubmitButton.tsx	G1_modified_tracked	Application components	required app source	modified tracked	Required
+64	src/config.ts	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+65	src/i18n/config.ts	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+66	src/i18n/dictionaries.ts	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+67	src/i18n/locales/en.ts	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+68	src/i18n/locales/hi.ts	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+69	src/i18n/locales/mr.ts	G1_modified_tracked	Runtime-critical application source	runtime-critical source	modified tracked	Required
+70	src/i18n/types.ts	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+71	src/lib/admin-data.ts	G5_missing_29	Shared libraries	required app source	clean tracked (ignored or generated)	Required
+72	src/lib/feedback.ts	G1_modified_tracked	Shared libraries	required app source	modified tracked	Required
+73	src/lib/navigation.ts	G5_missing_29	Shared libraries	required app source	clean tracked (ignored or generated)	Required
+74	src/lib/portal-labels.ts	G2_runtime_critical_untracked	Shared libraries	required app source	untracked	Required
+75	src/lib/profiles.ts	G5_missing_29	Shared libraries	required app source	clean tracked (ignored or generated)	Required
+76	src/lib/services.ts	G2_runtime_critical_untracked	Shared libraries	required app source	untracked	Required
+77	src/lib/site-config.ts	G1_modified_tracked	Shared libraries	required app source	modified tracked	Required
+78	src/lib/structured-data.ts	G1_modified_tracked	Shared libraries	required app source	modified tracked	Required
+79	src/lib/supabase/client.ts	G1_modified_tracked	Shared libraries	required app source	modified tracked	Required
+80	src/lib/supabase/enquiry-diagnostics.ts	G5_missing_29	Shared libraries	required app source	clean tracked (ignored or generated)	Required
+81	src/lib/supabase/env.ts	G2_runtime_critical_untracked	Shared libraries	required app source	untracked	Required
+82	src/lib/supabase/proxy.ts	G1_modified_tracked	Shared libraries	required app source	modified tracked	Required
+83	src/lib/supabase/server.ts	G1_modified_tracked	Shared libraries	required app source	modified tracked	Required
+84	src/lib/supabase/types.ts	G5_missing_29	Shared libraries	required app source	clean tracked (ignored or generated)	Required
+85	src/lib/validations.ts	G1_modified_tracked	Shared libraries	required app source	modified tracked	Required
+86	src/proxy.ts	G5_missing_29	Runtime-critical application source	runtime-critical source	clean tracked (ignored or generated)	Required
+87	supabase/migrations/001_initial_schema.sql	G3_supabase_migrations	Supabase configuration and migrations	Supabase migrations	clean tracked (ignored or generated)	Required
+88	supabase/migrations/002_security_hardening.sql	G3_supabase_migrations	Supabase configuration and migrations	Supabase migrations	clean tracked (ignored or generated)	Required
+89	supabase/migrations/003_security_hardening.sql	G3_supabase_migrations	Supabase configuration and migrations	Supabase migrations	clean tracked (ignored or generated)	Required
+90	supabase/README.md	G1_modified_tracked	Supabase configuration and migrations	required docs	modified tracked	Required
+91	tests/admin-validation.test.ts	G4_additional_tests	Tests	app tests	untracked	Required for verification
+92	tests/contact-consistency.test.ts	G4_additional_tests	Tests	app tests	untracked	Required for verification
+93	tests/enquiry-diagnostics.test.ts	G4_additional_tests	Tests	app tests	clean tracked (ignored or generated)	Required for verification
+94	tests/first-customer-lifecycle.test.ts	G4_additional_tests	Tests	app tests	untracked	Required for verification
+95	tests/locales.test.ts	G1_modified_tracked	Tests	app tests	modified tracked	Required for verification
+96	tests/portal-labels.test.ts	G4_additional_tests	Tests	app tests	untracked	Required for verification
+97	tests/profile-action.test.ts	G4_additional_tests	Tests	app tests	untracked	Required for verification
+98	tests/security.test.ts	G4_additional_tests	Tests	app tests	clean tracked (ignored or generated)	Required for verification
+99	tests/seo.test.ts	G4_additional_tests	Tests	app tests	untracked	Required for verification
+100	tests/services.test.ts	G4_additional_tests	Tests	app tests	untracked	Required for verification
+101	tests/supabase-env.test.ts	G4_additional_tests	Tests	app tests	untracked	Required for verification
+102	tsconfig.json	G5_missing_29	Build configuration	build/deployment config	clean tracked (ignored or generated)	Required
+103	vitest.config.mts	G5_missing_29	Build configuration	build/deployment config	clean tracked (ignored or generated)	Required
+

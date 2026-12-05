@@ -13,6 +13,11 @@
   --color-crimson-bright: #c93534;
   --color-bone: #f1f0eb;
 
+  /* Portal surfaces — derived from the four brand colors; no new hues. */
+  --color-rule: rgb(241 240 235 / 0.14);
+  --color-rule-strong: rgb(241 240 235 / 0.28);
+  --color-ink-muted: rgb(241 240 235 / 0.7);
+
   --font-display:
     "Space Grotesk Variable", "Noto Sans Devanagari Variable", ui-sans-serif, system-ui, sans-serif;
   --font-sans:
@@ -90,6 +95,17 @@
   font-weight: 600;
 }
 
+/* Devanagari glyphs need more vertical space than the Latin-tuned display
+   line-heights above. The token is set on :lang(hi) and :lang(mr). */
+:lang(hi) .display-xl,
+:lang(mr) .display-xl,
+:lang(hi) .display-lg,
+:lang(mr) .display-lg,
+:lang(hi) .display-md,
+:lang(mr) .display-md {
+  line-height: var(--deva-line);
+}
+
 /* Uppercase section eyebrows. */
 @utility eyebrow {
   font-size: 0.72rem;
@@ -103,6 +119,28 @@
 /* 1px hairline borders used across the design. */
 @utility hairline {
   border-color: rgb(241 240 235 / 0.1);
+}
+
+/* Readable secondary copy for account and portal surfaces. */
+@utility text-muted {
+  color: var(--color-ink-muted);
+}
+
+/* Stronger hairline for technical/ledger surfaces. */
+@utility ledger-rule {
+  border-color: var(--color-rule-strong);
+}
+
+/* Layered dossier surface used by the auth and portal shells. */
+@utility dossier-panel {
+  border: 1px solid var(--color-rule-strong);
+  background-color: rgb(6 17 12 / 0.62);
+}
+
+/* Horizontal ledger lines behind dense technical content. */
+@utility ledger-grid {
+  background-image: linear-gradient(var(--color-rule) 1px, transparent 1px);
+  background-size: 100% 3.5rem;
 }
 
 /* Forest-green atmospheric glow, layered behind content. */

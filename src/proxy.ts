@@ -26,6 +26,10 @@ import {
 const AUTH_ROUTES_ALLOWED_WHEN_SIGNED_IN = new Set([
   LOGIN_PATH,
   "/auth/reset-password",
+  // The OAuth exchange must run even when an older session cookie is still
+  // present; otherwise the proxy would bounce the callback to /dashboard and
+  // the PKCE code would never be exchanged.
+  "/auth/callback",
 ]);
 
 /**

@@ -1,0 +1,31 @@
+﻿seq,result,detail
+1,PASS,"A01 customer UPDATE own role to admin  [rejected, sqlstate 42501]"
+2,PASS,A02 customer role is still customer
+3,PASS,"A03 customer INSERT own profile with role=admin  [rejected, sqlstate 42501]"
+4,PASS,A04 no admin profile was created
+5,PASS,"A05 customer INSERT profile for a different id  [rejected, sqlstate 42501]"
+6,FAIL,"A06 customer INSERT own profile with role=customer  [rejected, sqlstate 42501 - should have succeeded]  permission denied for table profiles"
+7,FAIL,A07 the customer profile was created with role=customer  [expected true]
+8,FAIL,"A08 customer UPDATE own phone (non-role column)  [rejected, sqlstate 42501 - should have succeeded]  permission denied for table profiles"
+9,FAIL,"A09 customer SELECT own profile  [query errored, sqlstate 42501 - expected 1 rows]  permission denied for table profiles"
+10,FAIL,"A10 customer SELECT another user profile  [query errored, sqlstate 42501 - expected 0 rows]  permission denied for table profiles"
+11,FAIL,"A11 admin promotes customer via UPDATE  [rejected, sqlstate 42501 - should have succeeded]  permission denied for table profiles"
+12,FAIL,A12 the customer was promoted to admin  [expected true]
+13,PASS,A13 trusted context (SQL Editor) promotes customer  [accepted]
+14,FAIL,A14 the trusted promotion took effect  [expected true]
+15,PASS,A15 signup creates a customer profile  [accepted]
+16,PASS,A16 the new signup got role=customer
+17,FAIL,"A17 anonymous public enquiry submission  [rejected, sqlstate 42501 - should have succeeded]  permission denied for table enquiries"
+18,FAIL,A18 the anonymous enquiry was stored with status=new and no customer_id  [expected true]
+19,FAIL,"A19 authenticated customer public enquiry with own customer_id  [rejected, sqlstate 42501 - should have succeeded]  permission denied for table enquiries"
+20,FAIL,A20 the authenticated enquiry carries the submitting customer_id  [expected true]
+21,PASS,"A21 anonymous enquiry with status=converted  [rejected, sqlstate 42501]"
+22,PASS,"A22 anonymous enquiry with status=closed  [rejected, sqlstate 42501]"
+23,PASS,"A23 anonymous enquiry with a foreign customer_id  [rejected, sqlstate 42501]"
+24,PASS,"A24 authenticated customer enquiry with a foreign customer_id  [rejected, sqlstate 42501]"
+25,PASS,"A25 anonymous enquiry with a backdated created_at  [rejected, sqlstate 42501]"
+26,PASS,"A26 policy alone rejects status=converted (trigger disabled)  [rejected, sqlstate 42501]"
+27,FAIL,"A27 admin updates an enquiry status  [rejected, sqlstate 42501 - should have succeeded]  permission denied for table enquiries"
+28,FAIL,A28 the enquiry status was changed  [expected true]
+29,PASS,"A29 anonymous SELECT enquiries  [denied, sqlstate 42501]"
+30,FAIL,"A30 authenticated customer SELECT own enquiry  [query errored, sqlstate 42501 - expected 1 rows]  permission denied for table enquiries"

@@ -1,0 +1,13 @@
+﻿ 244 temporary tooling
+  39 required app source
+  35 historical reports
+  34 runtime-critical source
+  19 required docs
+  11 app tests
+  10 build/deployment config
+  10 public assets
+   3 Supabase migrations
+   1 sensitive/excluded files
+   1 DB tests
+TOTAL: 407
+

@@ -1,0 +1,20 @@
+﻿RELEASE_MANIFEST_COUNTS
+TOTAL_GROUPS_SUM: 103
+TOTAL_UNIQUE: 103
+G1_modified_tracked: 54
+G2_runtime_critical_untracked: 5
+G3_supabase_migrations: 3
+G4_additional_tests: 10
+G5_missing_29: 29
+G6_de_duplication_corrections: 2
+UNIQUE_CATEGORY_COUNTS:
+ 39 required app source
+ 34 runtime-critical source
+ 11 app tests
+  8 build/deployment config
+  3 Supabase migrations
+  3 required docs
+  3 historical reports
+  1 sensitive/excluded files (placeholder-only, authorized inclusion)
+  1 public assets
+

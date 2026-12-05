@@ -1,0 +1,13 @@
+{
+  "base_url": "http://localhost:3002",
+  "surfaces": {
+    "desktop-en": [],
+    "desktop-hi": [],
+    "desktop-mr": [],
+    "mobile-en": [],
+    "mobile-hi": [],
+    "mobile-mr": [],
+    "login-error": []
+  },
+  "total_violations": 0
+}

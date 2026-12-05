@@ -1,0 +1,29 @@
+﻿ 244 temporary tooling
+  39 required app source
+  34 runtime-critical source
+  33 historical reports
+  19 required docs
+  11 app tests
+  10 public assets
+  10 build/deployment config
+   3 Supabase migrations
+   2 generated evidence
+   1 sensitive/excluded files
+   1 DB tests
+TOTAL: 407
+INCLUSION_BY_CATEGORY:
+  11 app tests, Required for verification
+  10 build/deployment config, Required
+   1 DB tests, Required
+   2 generated evidence, Evidence only
+  33 historical reports, Evidence only
+  10 public assets, Required
+  39 required app source, Required
+   1 required docs, Required
+  18 required docs, Required for handoff
+  34 runtime-critical source, Required
+   1 sensitive/excluded files, Required contract, placeholders only
+   3 Supabase migrations, Required
+ 232 temporary tooling, Evidence only
+  12 temporary tooling, Required for verification
+

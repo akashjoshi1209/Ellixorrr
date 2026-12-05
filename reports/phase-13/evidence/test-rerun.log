@@ -1,0 +1,17 @@
+﻿corepack.cmd : $ vitest run
+At line:1 char:274
++ ... l\Temp\opencode\ellixorrr-phase13'; & corepack pnpm test 2>&1 | Tee-O ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ($ vitest run:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+ RUN  v5.1.0 C:/Users/joshi/AppData/Local/Temp/opencode/ellixorrr-phase13/snapshot/source
+
+
+ Test Files  11 passed (11)
+      Tests  87 passed (87)
+   Start at  13:44:17
+   Duration  639ms (import 69%, transform 13%, tests 12%, worker 6%)
+
+

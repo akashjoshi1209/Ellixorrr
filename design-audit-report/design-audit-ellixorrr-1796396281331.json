@@ -1,0 +1,2124 @@
+{
+  "timestamp": "2026-12-04T14:57:08.406Z",
+  "phases": {
+    "mechanical": {
+      "consoleErrors": 0,
+      "consoleWarnings": 4,
+      "jsErrors": 0,
+      "failedRequests": 0,
+      "failedRequestDetails": []
+    },
+    "firstImpression": {
+      "title": "Ellixorrr — Websites, Applications, Automations & Custom Solutions",
+      "metaDescription": "Ellixorrr is a SaaS and technology agency that helps businesses earn more while keeping operations simple — websites, applications, automations and custom solutions built around your actual requirements.",
+      "url": "http://localhost:3000/en",
+      "screenshot": "homepage-first-impression.png"
+    },
+    "pageAudit": {
+      "homepage": {
+        "url": "http://localhost:3000/en",
+        "viewports": {
+          "mobile": {
+            "screenshot": "homepage-mobile.png",
+            "width": 375,
+            "height": 667,
+            "domInfo": {
+              "totalElements": 498,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 39,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 130,
+                "a": 28,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 43,
+                "button": 2,
+                "svg": 21,
+                "path": 36,
+                "main": 1,
+                "section": 7,
+                "canvas": 1,
+                "p": 49,
+                "h1": 1,
+                "h2": 9,
+                "ul": 6,
+                "li": 27,
+                "circle": 1,
+                "h3": 20,
+                "rect": 8,
+                "ol": 1,
+                "article": 3,
+                "form": 1,
+                "input": 5,
+                "label": 6,
+                "select": 1,
+                "option": 5,
+                "textarea": 1,
+                "footer": 1,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Earn more.Run simpler."
+                },
+                {
+                  "tag": "H2",
+                  "text": "Technology should grow your business — not complicate it."
+                },
+                {
+                  "tag": "H2",
+                  "text": "Four services. No filler."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Websites"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Applications"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Automations"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Custom Solutions"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Built on responsibility, not promises."
+                },
+                {
+                  "tag": "H3",
+                  "text": "We understand your business first"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Customized around actual requirements"
+                },
+                {
+                  "tag": "H3",
+                  "text": "We take ongoing responsibility"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Advanced technology, simply used"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Five steps, in this order."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Understand the business"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Identify requirements"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Design the solution"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Develop and deploy"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Maintain and improve"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Proof, as it's earned."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Client project"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Personal project"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Demo build"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Tell us how your business runs."
+                },
+                {
+                  "tag": "H3",
+                  "text": "WhatsApp"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Email"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Phone"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Send a project enquiry"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "tablet": {
+            "screenshot": "homepage-tablet.png",
+            "width": 768,
+            "height": 1024,
+            "domInfo": {
+              "totalElements": 500,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 41,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 130,
+                "a": 28,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 43,
+                "button": 2,
+                "svg": 21,
+                "path": 36,
+                "main": 1,
+                "section": 7,
+                "canvas": 1,
+                "p": 49,
+                "h1": 1,
+                "h2": 9,
+                "ul": 6,
+                "li": 27,
+                "circle": 1,
+                "h3": 20,
+                "rect": 8,
+                "ol": 1,
+                "article": 3,
+                "form": 1,
+                "input": 5,
+                "label": 6,
+                "select": 1,
+                "option": 5,
+                "textarea": 1,
+                "footer": 1,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Earn more.Run simpler."
+                },
+                {
+                  "tag": "H2",
+                  "text": "Technology should grow your business — not complicate it."
+                },
+                {
+                  "tag": "H2",
+                  "text": "Four services. No filler."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Websites"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Applications"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Automations"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Custom Solutions"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Built on responsibility, not promises."
+                },
+                {
+                  "tag": "H3",
+                  "text": "We understand your business first"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Customized around actual requirements"
+                },
+                {
+                  "tag": "H3",
+                  "text": "We take ongoing responsibility"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Advanced technology, simply used"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Five steps, in this order."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Understand the business"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Identify requirements"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Design the solution"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Develop and deploy"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Maintain and improve"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Proof, as it's earned."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Client project"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Personal project"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Demo build"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Tell us how your business runs."
+                },
+                {
+                  "tag": "H3",
+                  "text": "WhatsApp"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Email"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Phone"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Send a project enquiry"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "desktop": {
+            "screenshot": "homepage-desktop.png",
+            "width": 1440,
+            "height": 900,
+            "domInfo": {
+              "totalElements": 500,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 41,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 130,
+                "a": 28,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 43,
+                "button": 2,
+                "svg": 21,
+                "path": 36,
+                "main": 1,
+                "section": 7,
+                "canvas": 1,
+                "p": 49,
+                "h1": 1,
+                "h2": 9,
+                "ul": 6,
+                "li": 27,
+                "circle": 1,
+                "h3": 20,
+                "rect": 8,
+                "ol": 1,
+                "article": 3,
+                "form": 1,
+                "input": 5,
+                "label": 6,
+                "select": 1,
+                "option": 5,
+                "textarea": 1,
+                "footer": 1,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Earn more.Run simpler."
+                },
+                {
+                  "tag": "H2",
+                  "text": "Technology should grow your business — not complicate it."
+                },
+                {
+                  "tag": "H2",
+                  "text": "Four services. No filler."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Websites"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Applications"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Automations"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Custom Solutions"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Built on responsibility, not promises."
+                },
+                {
+                  "tag": "H3",
+                  "text": "We understand your business first"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Customized around actual requirements"
+                },
+                {
+                  "tag": "H3",
+                  "text": "We take ongoing responsibility"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Advanced technology, simply used"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Five steps, in this order."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Understand the business"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Identify requirements"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Design the solution"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Develop and deploy"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Maintain and improve"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Proof, as it's earned."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Client project"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Personal project"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Demo build"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Tell us how your business runs."
+                },
+                {
+                  "tag": "H3",
+                  "text": "WhatsApp"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Email"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Phone"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Send a project enquiry"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "large-desktop": {
+            "screenshot": "homepage-large-desktop.png",
+            "width": 1920,
+            "height": 1080,
+            "domInfo": {
+              "totalElements": 500,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 41,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 130,
+                "a": 28,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 43,
+                "button": 2,
+                "svg": 21,
+                "path": 36,
+                "main": 1,
+                "section": 7,
+                "canvas": 1,
+                "p": 49,
+                "h1": 1,
+                "h2": 9,
+                "ul": 6,
+                "li": 27,
+                "circle": 1,
+                "h3": 20,
+                "rect": 8,
+                "ol": 1,
+                "article": 3,
+                "form": 1,
+                "input": 5,
+                "label": 6,
+                "select": 1,
+                "option": 5,
+                "textarea": 1,
+                "footer": 1,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Earn more.Run simpler."
+                },
+                {
+                  "tag": "H2",
+                  "text": "Technology should grow your business — not complicate it."
+                },
+                {
+                  "tag": "H2",
+                  "text": "Four services. No filler."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Websites"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Applications"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Automations"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Custom Solutions"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Built on responsibility, not promises."
+                },
+                {
+                  "tag": "H3",
+                  "text": "We understand your business first"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Customized around actual requirements"
+                },
+                {
+                  "tag": "H3",
+                  "text": "We take ongoing responsibility"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Advanced technology, simply used"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Five steps, in this order."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Understand the business"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Identify requirements"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Design the solution"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Develop and deploy"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Maintain and improve"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Proof, as it's earned."
+                },
+                {
+                  "tag": "H3",
+                  "text": "Client project"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Personal project"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Demo build"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Tell us how your business runs."
+                },
+                {
+                  "tag": "H3",
+                  "text": "WhatsApp"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Email"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Phone"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Send a project enquiry"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          }
+        },
+        "accessibility": {},
+        "domStructure": {}
+      },
+      "admin": {
+        "url": "http://localhost:3000/en/admin",
+        "viewports": {
+          "mobile": {
+            "screenshot": "admin-mobile.png",
+            "width": 375,
+            "height": 667,
+            "domInfo": {
+              "totalElements": 205,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 5,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "tablet": {
+            "screenshot": "admin-tablet.png",
+            "width": 768,
+            "height": 1024,
+            "domInfo": {
+              "totalElements": 205,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 5,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "desktop": {
+            "screenshot": "admin-desktop.png",
+            "width": 1440,
+            "height": 900,
+            "domInfo": {
+              "totalElements": 205,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 5,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "large-desktop": {
+            "screenshot": "admin-large-desktop.png",
+            "width": 1920,
+            "height": 1080,
+            "domInfo": {
+              "totalElements": 205,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 5,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          }
+        },
+        "accessibility": {},
+        "domStructure": {}
+      },
+      "auth-login": {
+        "url": "http://localhost:3000/en/auth/login",
+        "viewports": {
+          "mobile": {
+            "screenshot": "auth-login-mobile.png",
+            "width": 375,
+            "height": 667,
+            "domInfo": {
+              "totalElements": 204,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 4,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "tablet": {
+            "screenshot": "auth-login-tablet.png",
+            "width": 768,
+            "height": 1024,
+            "domInfo": {
+              "totalElements": 204,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 4,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "desktop": {
+            "screenshot": "auth-login-desktop.png",
+            "width": 1440,
+            "height": 900,
+            "domInfo": {
+              "totalElements": 204,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 4,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "large-desktop": {
+            "screenshot": "auth-login-large-desktop.png",
+            "width": 1920,
+            "height": 1080,
+            "domInfo": {
+              "totalElements": 204,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 4,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          }
+        },
+        "accessibility": {},
+        "domStructure": {}
+      },
+      "auth-register": {
+        "url": "http://localhost:3000/en/auth/register",
+        "viewports": {
+          "mobile": {
+            "screenshot": "auth-register-mobile.png",
+            "width": 375,
+            "height": 667,
+            "domInfo": {
+              "totalElements": 195,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 24,
+                "a": 24,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 12,
+                "button": 2,
+                "svg": 6,
+                "path": 9,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "h1": 1,
+                "form": 1,
+                "input": 6,
+                "label": 4,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "rect": 2,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Create account"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "tablet": {
+            "screenshot": "auth-register-tablet.png",
+            "width": 768,
+            "height": 1024,
+            "domInfo": {
+              "totalElements": 195,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 24,
+                "a": 24,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 12,
+                "button": 2,
+                "svg": 6,
+                "path": 9,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "h1": 1,
+                "form": 1,
+                "input": 6,
+                "label": 4,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "rect": 2,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Create account"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "desktop": {
+            "screenshot": "auth-register-desktop.png",
+            "width": 1440,
+            "height": 900,
+            "domInfo": {
+              "totalElements": 195,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 24,
+                "a": 24,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 12,
+                "button": 2,
+                "svg": 6,
+                "path": 9,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "h1": 1,
+                "form": 1,
+                "input": 6,
+                "label": 4,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "rect": 2,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Create account"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "large-desktop": {
+            "screenshot": "auth-register-large-desktop.png",
+            "width": 1920,
+            "height": 1080,
+            "domInfo": {
+              "totalElements": 195,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 24,
+                "a": 24,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 12,
+                "button": 2,
+                "svg": 6,
+                "path": 9,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "h1": 1,
+                "form": 1,
+                "input": 6,
+                "label": 4,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "rect": 2,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Create account"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          }
+        },
+        "accessibility": {},
+        "domStructure": {}
+      },
+      "dashboard": {
+        "url": "http://localhost:3000/en/dashboard",
+        "viewports": {
+          "mobile": {
+            "screenshot": "dashboard-mobile.png",
+            "width": 375,
+            "height": 667,
+            "domInfo": {
+              "totalElements": 205,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 5,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "tablet": {
+            "screenshot": "dashboard-tablet.png",
+            "width": 768,
+            "height": 1024,
+            "domInfo": {
+              "totalElements": 205,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 5,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "desktop": {
+            "screenshot": "dashboard-desktop.png",
+            "width": 1440,
+            "height": 900,
+            "domInfo": {
+              "totalElements": 205,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 5,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          },
+          "large-desktop": {
+            "screenshot": "dashboard-large-desktop.png",
+            "width": 1920,
+            "height": 1080,
+            "domInfo": {
+              "totalElements": 205,
+              "tagCounts": {
+                "html": 1,
+                "head": 1,
+                "link": 12,
+                "script": 32,
+                "style": 1,
+                "meta": 19,
+                "title": 1,
+                "body": 1,
+                "div": 25,
+                "a": 25,
+                "header": 1,
+                "img": 2,
+                "nav": 3,
+                "span": 16,
+                "button": 3,
+                "svg": 7,
+                "path": 13,
+                "main": 1,
+                "section": 1,
+                "p": 6,
+                "circle": 1,
+                "rect": 3,
+                "h1": 1,
+                "form": 1,
+                "input": 5,
+                "label": 2,
+                "footer": 1,
+                "h2": 3,
+                "ul": 3,
+                "li": 11,
+                "noscript": 1,
+                "nextjs-portal": 1,
+                "next-route-announcer": 1
+              },
+              "hasMain": true,
+              "hasHeader": true,
+              "hasFooter": true,
+              "hasNav": true,
+              "headingStructure": [
+                {
+                  "tag": "H1",
+                  "text": "Log in"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Navigate"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Language"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Contact"
+                }
+              ]
+            },
+            "accessibility": {
+              "issues": 0,
+              "details": []
+            }
+          }
+        },
+        "accessibility": {},
+        "domStructure": {}
+      }
+    },
+    "interactionFlow": {
+      "buttons": 2,
+      "links": 28,
+      "inputs": 7,
+      "focusableElements": 37,
+      "hasSkipLink": true,
+      "focusStyles": []
+    },
+    "consistency": {
+      "sharedComponents": {
+        "header": {
+          "count": 1,
+          "classes": "fixed inset-x-0 top-0 z-50 transition-colors duration-500 border-b border-transparent ",
+          "outerHTML": "<header class=\"fixed inset-x-0 top-0 z-50 transition-colors duration-500 border-b border-transparent \"><div class=\"mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-gutter md:h-20\"><a href=\"/en\" class=\"group inline-flex items-center\" aria-label=\"ELLIXORRR — Home\"><img src=\"/ellixorrr-emblem.svg\" alt=\"\" aria-hidden=\"true\" draggable=\"false\" class=\"h-8 w-auto shrink-0 transition-opacity duration-300 group-hover:opacity-80\"></a><nav aria-label=\"Primary navigation\" class=\"hidden items"
+        },
+        "footer": {
+          "count": 1,
+          "classes": "border-t border-bone/10 bg-forest",
+          "outerHTML": "<footer class=\"border-t border-bone/10 bg-forest\"><div class=\"mx-auto max-w-7xl px-gutter py-16\"><div class=\"grid gap-12 md:grid-cols-12\"><div class=\"md:col-span-5\"><div class=\"flex items-center gap-3\"><img src=\"/ellixorrr-emblem.svg\" alt=\"\" aria-hidden=\"true\" draggable=\"false\" class=\"h-7 w-auto\"><span class=\"font-display text-lg font-semibold tracking-[0.18em] text-bone\">ELLIXORRR</span></div><p class=\"mt-5 max-w-sm text-sm leading-relaxed text-bone/60\">Premium technology execution with approac"
+        },
+        "nav": {
+          "count": 3,
+          "classes": "hidden items-center gap-7 lg:flex",
+          "outerHTML": "<nav aria-label=\"Primary navigation\" class=\"hidden items-center gap-7 lg:flex\"><a href=\"#home\" class=\"text-sm text-bone transition-colors duration-200 hover:text-crimson-bright focus-visible:text-crimson-bright\">Home</a><a href=\"#services\" class=\"text-sm text-bone transition-colors duration-200 hover:text-crimson-bright focus-visible:text-crimson-bright\">Services</a><a href=\"#about\" class=\"text-sm text-bone transition-colors duration-200 hover:text-crimson-bright focus-visible:text-crimson-brigh"
+        }
+      },
+      "spacingValues": [
+        "normal",
+        "-1px",
+        "1px",
+        "2px",
+        "4px",
+        "7px",
+        "8px",
+        "12px",
+        "16px",
+        "20px",
+        "24px",
+        "28px",
+        "32px",
+        "40px",
+        "48px",
+        "56px",
+        "64px",
+        "96px",
+        "128px",
+        "160px",
+        "192px"
+      ]
+    },
+    "triage": {
+      "critical": [],
+      "high": [],
+      "medium": [],
+      "low": []
+    },
+    "fixes": [
+      {
+        "id": "fix-spacing-scale",
+        "priority": "medium",
+        "description": "Consolidate spacing values to a consistent 8px base scale",
+        "location": "src/app/globals.css / tailwind.config.ts",
+        "rationale": "Reduce visual noise, improve consistency"
+      },
+      {
+        "id": "fix-color-palette",
+        "priority": "medium",
+        "description": "Audit and reduce color palette to semantic tokens (primary, secondary, accent, neutral, semantic)",
+        "location": "src/app/globals.css",
+        "rationale": "Too many arbitrary colors indicate design system gaps"
+      }
+    ],
+    "finalAudit": {
+      "skipLinkFixed": true,
+      "remainingImagesWithoutAlt": 0,
+      "remainingInputsWithoutLabels": 4,
+      "focusableElements": 37
+    }
+  },
+  "issues": [
+    {
+      "phase": "mechanical",
+      "type": "warning",
+      "message": "[.WebGL-0x28d4037da400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "url": "http://localhost:3000/en"
+    },
+    {
+      "phase": "mechanical",
+      "type": "warning",
+      "message": "[.WebGL-0x28d4037da400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "url": "http://localhost:3000/en"
+    },
+    {
+      "phase": "mechanical",
+      "type": "warning",
+      "message": "[.WebGL-0x28d4037da400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "url": "http://localhost:3000/en"
+    },
+    {
+      "phase": "mechanical",
+      "type": "warning",
+      "message": "[.WebGL-0x28d4037da400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+      "url": "http://localhost:3000/en"
+    }
+  ],
+  "designTokens": {
+    "cssVariables": {
+      "--container-md": "28rem",
+      "--tw-ring-offset-shadow": "0 0 #0000",
+      "--tw-inset-shadow-alpha": "100%",
+      "--tw-ring-shadow": "0 0 #0000",
+      "--text-2xl": "1.5rem",
+      "--leading-relaxed": "1.625",
+      "--color-rule": "#f1f0eb24",
+      "--tw-drop-shadow-alpha": "100%",
+      "--text-lg": "1.125rem",
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--tw-outline-style": "solid",
+      "--text-2xl--line-height": "calc(2 / 1.5)",
+      "--container-5xl": "64rem",
+      "--tw-inset-ring-shadow": "0 0 #0000",
+      "--text-base--line-height": "calc(1.5 / 1)",
+      "--spacing": ".25rem",
+      "--color-crimson-bright": "#c93534",
+      "--tw-translate-z": "0",
+      "--tw-gradient-via": "rgba(0, 0, 0, 0)",
+      "--font-mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\",\n      \"Courier New\", monospace",
+      "--tracking-wider": ".05em",
+      "--tracking-wide": ".025em",
+      "--font-weight-semibold": "600",
+      "--container-3xl": "48rem",
+      "--text-sm": ".875rem",
+      "--tw-translate-y": "0",
+      "--color-forest": "#06110c",
+      "--animate-spin": "spin 1s linear infinite",
+      "--container-4xl": "56rem",
+      "--tw-inset-shadow": "0 0 #0000",
+      "--tw-ring-offset-color": "#fff",
+      "--spacing-gutter": "clamp(1.25rem, 5vw, 6rem)",
+      "--text-lg--line-height": "calc(1.75 / 1.125)",
+      "--tw-gradient-from": "rgba(0, 0, 0, 0)",
+      "--color-ink-muted": "#f1f0ebb3",
+      "--tw-shadow-alpha": "100%",
+      "--tw-gradient-to": "rgba(0, 0, 0, 0)",
+      "--color-rule-strong": "#f1f0eb47",
+      "--font-sans": "\"Inter Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--tw-border-style": "solid",
+      "--color-crimson": "#a31c1b",
+      "--container-2xl": "42rem",
+      "--tw-shadow": "0 0 #0000",
+      "--container-sm": "24rem",
+      "--tw-translate-x": "0",
+      "--tw-ring-offset-width": "0px",
+      "--text-sm--line-height": "calc(1.25 / .875)",
+      "--tw-gradient-via-position": "50%",
+      "--text-xs": ".75rem",
+      "--default-font-family": "\"Inter Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--text-xs--line-height": "calc(1 / .75)",
+      "--container-lg": "32rem",
+      "--font-weight-medium": "500",
+      "--tw-gradient-to-position": "100%",
+      "--default-transition-duration": ".15s",
+      "--animate-bounce": "bounce 1s infinite",
+      "--font-display": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--color-bone": "#f1f0eb",
+      "--tw-space-y-reverse": "0",
+      "--radius-md": ".375rem",
+      "--container-xl": "36rem",
+      "--container-xs": "20rem",
+      "--container-7xl": "80rem",
+      "--text-base": "1rem",
+      "--tw-gradient-from-position": "0%",
+      "--blur-sm": "8px",
+      "--default-mono-font-family": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\",\n      \"Courier New\", monospace",
+      "--color-charcoal": "#171717"
+    },
+    "fontFamilies": [
+      "\"Inter Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif",
+      "__nextjs-Geist, Geist, -apple-system, \"Source Sans Pro\", sans-serif"
+    ],
+    "colors": [
+      "rgb(0, 0, 0)",
+      "none",
+      "rgb(241, 240, 235)",
+      "rgb(23, 23, 23)",
+      "oklab(0.164558 -0.0193511 0.00527832 / 0.6)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.1)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.6)",
+      "oklab(0.164558 -0.0193511 0.00527832 / 0.8)",
+      "oklab(0.164558 -0.0193511 0.00527832 / 0.5)",
+      "rgb(163, 28, 27)",
+      "rgba(241, 240, 235, 0.55)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.7)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.2)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.4)",
+      "rgb(6, 17, 12)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.06)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.5)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.3)",
+      "rgb(201, 53, 52)",
+      "oklab(0.204625 0.00000931323 0.00000409782 / 0.4)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.35)",
+      "oklab(0.463544 0.151241 0.0782006 / 0.6)",
+      "oklab(0.463544 0.151241 0.0782006 / 0.1)",
+      "oklab(0.463544 0.151241 0.0782006 / 0.2)",
+      "oklab(0.954515 -0.000818193 0.00669628 / 0.55)",
+      "rgb(117, 117, 117)"
+    ],
+    "spacing": [
+      "normal",
+      "-1px",
+      "1px",
+      "2px",
+      "4px",
+      "7px",
+      "8px",
+      "10px",
+      "12px",
+      "16px",
+      "20px",
+      "24px",
+      "28px",
+      "32px",
+      "40px",
+      "48px",
+      "56px",
+      "64px",
+      "96px",
+      "128px",
+      "160px",
+      "192px"
+    ]
+  },
+  "scores": {
+    "designScore": 100,
+    "aiSlopScore": 0,
+    "slopIndicators": [],
+    "totalA11yIssues": 0,
+    "breakdown": {
+      "mechanical": 100,
+      "accessibility": 100,
+      "consistency": 89.5,
+      "interaction": 100
+    }
+  }
+}

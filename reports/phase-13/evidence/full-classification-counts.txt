@@ -1,0 +1,15 @@
+﻿ 205 temporary tooling
+  86 historical reports
+  26 required app source
+  24 runtime-critical source
+  16 required docs
+   9 app tests
+   3 generated evidence
+   1 build/deployment config
+   1 public assets
+   1 sensitive/excluded files
+TOTAL: 372
+DB_TEST_PATHS:
+SENSITIVE_PATHS_IN_STATUS:
+  .env.example
+

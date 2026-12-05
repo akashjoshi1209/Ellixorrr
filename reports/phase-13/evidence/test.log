@@ -1,0 +1,57 @@
+﻿corepack.cmd : $ vitest run
+At line:1 char:354
++ ... l\Temp\opencode\ellixorrr-phase13'; & corepack pnpm test 2>&1 | Tee-O ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ($ vitest run:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+ RUN  v5.1.0 C:/Users/joshi/AppData/Local/Temp/opencode/ellixorrr-phase13/snapshot/source
+
+ Γ¥» tests/security.test.ts (30 tests | 2 failed) 36ms
+   Γ¥» app origin (4)
+     ├ù falls back to the production domain in production 9ms
+     ├ù never falls back to NEXT_PUBLIC_SUPABASE_URL 2ms
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ» Failed Tests 2 ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+
+ FAIL  tests/security.test.ts > app origin > falls back to the production domain in production
+AssertionError: expected 'http://localhost:3000' to be 'https://ellixorrr.dpdns.org' // Object.is equality
+
+Expected: "https://ellixorrr.dpdns.org"
+Received: "http://localhost:3000"
+
+ Γ¥» tests/security.test.ts:259:28
+    257|   it("falls back to the production domain in production", () => {
+    258|     vi.stubEnv("NODE_ENV", "production");
+    259|     expect(getAppOrigin()).toBe("https://ellixorrr.dpdns.org");
+       |                            ^
+    260|   });
+    261|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[1/2]ΓÄ»
+
+ FAIL  tests/security.test.ts > app origin > never falls back to NEXT_PUBLIC_SUPABASE_URL
+AssertionError: expected 'http://localhost:3000' to be 'https://ellixorrr.dpdns.org' // Object.is equality
+
+Expected: "https://ellixorrr.dpdns.org"
+Received: "http://localhost:3000"
+
+ Γ¥» tests/security.test.ts:265:28
+    263|     vi.stubEnv("NODE_ENV", "production");
+    264|     vi.stubEnv("NEXT_PUBLIC_SUPABASE_URL", "https://example.supabase.cΓÇª
+    265|     expect(getAppOrigin()).toBe("https://ellixorrr.dpdns.org");
+       |                            ^
+    266|     expect(getAppOrigin()).not.toContain("supabase.co");
+    267|   });
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[2/2]ΓÄ»
+
+
+ Test Files  1 failed | 10 passed (11)
+      Tests  2 failed | 85 passed (87)
+   Start at  13:43:38
+   Duration  1.01s (import 46%, transform 43%, tests 8%, worker 4%)
+
+[ELIFECYCLE] Test failed. See above for more details.
+

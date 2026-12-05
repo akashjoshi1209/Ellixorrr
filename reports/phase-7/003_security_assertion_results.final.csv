@@ -1,0 +1,31 @@
+﻿seq,result,detail
+1,PASS,"A01 customer UPDATE own role to admin  [rejected, sqlstate P0001]"
+2,PASS,A02 customer role is still customer
+3,PASS,"A03 customer INSERT own profile with role=admin  [rejected, sqlstate P0001]"
+4,PASS,A04 no admin profile was created
+5,PASS,"A05 customer INSERT profile for a different id  [rejected, sqlstate 42501]"
+6,PASS,A06 customer INSERT own profile with role=customer  [accepted]
+7,PASS,A07 the customer profile was created with role=customer
+8,PASS,A08 customer UPDATE own phone (non-role column)  [accepted]
+9,PASS,A09 customer SELECT own profile  [1 rows]
+10,PASS,A10 customer SELECT another user profile  [0 rows]
+11,PASS,A11 admin promotes customer via UPDATE  [accepted]
+12,PASS,A12 the customer was promoted to admin
+13,PASS,A13 trusted context (SQL Editor) promotes customer  [accepted]
+14,PASS,A14 the trusted promotion took effect
+15,PASS,A15 signup creates a customer profile  [accepted]
+16,PASS,A16 the new signup got role=customer
+17,PASS,A17 anonymous public enquiry submission  [accepted]
+18,PASS,A18 the anonymous enquiry was stored with status=new and no customer_id
+19,PASS,A19 authenticated customer public enquiry with own customer_id  [accepted]
+20,PASS,A20 the authenticated enquiry carries the submitting customer_id
+21,PASS,"A21 anonymous enquiry with status=converted  [rejected, sqlstate 42501]"
+22,PASS,"A22 anonymous enquiry with status=closed  [rejected, sqlstate 42501]"
+23,PASS,"A23 anonymous enquiry with a foreign customer_id  [rejected, sqlstate 42501]"
+24,PASS,"A24 authenticated customer enquiry with a foreign customer_id  [rejected, sqlstate P0001]"
+25,PASS,"A25 anonymous enquiry with a backdated created_at  [rejected, sqlstate 42501]"
+26,PASS,"A26 policy alone rejects status=converted (trigger disabled)  [rejected, sqlstate 42501]"
+27,PASS,A27 admin updates an enquiry status  [accepted]
+28,PASS,A28 the enquiry status was changed
+29,PASS,A29 anonymous SELECT enquiries  [0 rows]
+30,PASS,A30 authenticated customer SELECT own enquiry  [1 rows]

@@ -1,0 +1,51 @@
+﻿corepack.cmd : $ next build
+At line:1 char:323
++ ... \Temp\opencode\ellixorrr-phase13'; & corepack pnpm build 2>&1 | Tee-O ...
++                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ($ next build:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Γû▓ Next.js 16.4.6 (Turbopack)
+Γ£ô Running next.config.ts took 180ms
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 4.3s
+  Running TypeScript ...
+  Finished TypeScript in 4.1s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/44) ...
+  Generating static pages using 11 workers (11/44) 
+  Generating static pages using 11 workers (22/44) 
+  Generating static pages using 11 workers (33/44) 
+Γ£ô Generating static pages using 11 workers (44/44) in 351ms
+  Finalizing page optimization ...
+
+Route (app)
+Γöî Γùï /_not-found
+Γö£ ╞Æ /[locale]
+Γö£ ╞Æ /[locale]/[...rest]
+Γö£ ╞Æ /[locale]/admin
+Γö£ ╞Æ /[locale]/admin/customers
+Γö£ ╞Æ /[locale]/admin/enquiries
+Γö£ ╞Æ /[locale]/admin/projects
+Γö£ ╞Æ /[locale]/auth/forgot-password
+Γö£ ╞Æ /[locale]/auth/login
+Γö£ ╞Æ /[locale]/auth/register
+Γö£ ╞Æ /[locale]/auth/reset-password
+Γö£ ╞Æ /[locale]/dashboard
+Γö£ ╞Æ /[locale]/dashboard/profile
+Γö£ ╞Æ /[locale]/dashboard/projects
+Γö£ ╞Æ /[locale]/dashboard/projects/[id]
+Γö£ Γùï /apple-icon.png
+Γö£ Γùï /icon.png
+Γö£ Γùï /icon.svg
+Γö£ Γùï /robots.txt
+Γöö Γùï /sitemap.xml
+
+
+╞Æ Proxy (Middleware)
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+
+

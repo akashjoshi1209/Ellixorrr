@@ -1,0 +1,51 @@
+﻿Γ£ô Lockfile passes supply-chain policies (verified 2d ago)
+Lockfile is up to date, resolution step is skipped
+Update available! 12.18.0 ΓåÆ 12.23.0.
+Changelog: https://pnpm.io/v/12.23.0
+To update, run: Invoke-WebRequest https://get.pnpm.io/install.ps1 -UseBasicParsing | Invoke-Expression
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: C:\Users\joshi\AppData\Local\pnpm\store\v11
+  Virtual store is at:             node_modules/.pnpm
+Progress: resolved 104, reused 104, downloaded 0, added 93
+Progress: resolved 189, reused 189, downloaded 0, added 177
+Progress: resolved 282, reused 282, downloaded 0, added 271
+Progress: resolved 326, reused 326, downloaded 0, added 316
+Progress: resolved 385, reused 385, downloaded 0, added 377
+Progress: resolved 401, reused 401, downloaded 0, added 398
+Progress: resolved 402, reused 402, downloaded 0, added 402
+Packages: +402
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 402, reused 402, downloaded 0, added 402, done
+
+dependencies:
++ @fontsource-variable/inter 5.3.0
++ @fontsource-variable/noto-sans-devanagari 5.3.0
++ @fontsource-variable/space-grotesk 5.3.0
++ @next/third-parties 16.4.6
++ @supabase/ssr 0.12.7
++ @supabase/supabase-js 2.119.0
++ gsap 3.15.1
++ lucide-react 1.73.0
++ motion 14.14.0
++ next 16.4.6
++ react 19.3.0
++ react-dom 19.3.0
++ three 0.149.0
++ zod 4.6.7
+
+devDependencies:
++ @tailwindcss/turbopack 4.3.3
++ @types/node 20.19.43
++ @types/react 19.3.0
++ @types/react-dom 19.3.0
++ @types/three 0.149.0
++ axe-core 4.14.0
++ eslint 9.39.5
++ eslint-config-next 16.4.6
++ prettier 3.10.1
++ tailwindcss 4.3.3
++ typescript 5.9.3
++ vitest 5.1.0
+
+Done in 10.9s using pnpm v12.18.0
+

@@ -1,0 +1,373 @@
+﻿ M .gitignore
+ M README.md
+ M docs/phase4-stage1-report.md
+ M public/llms.txt
+ M reports/FINAL_SEO_AEO_GEO_IMPLEMENTATION_REPORT.md
+ M reports/PHASE_4_AEO_GEO_REPORT.md
+ M reports/STAGE_2D_REPORT.md
+ M src/actions/admin.ts
+ M src/actions/auth.ts
+ M src/app/[locale]/admin/customers/page.tsx
+ M src/app/[locale]/admin/enquiries/page.tsx
+ M src/app/[locale]/admin/page.tsx
+ M src/app/[locale]/admin/projects/page.tsx
+ M src/app/[locale]/auth/forgot-password/page.tsx
+ M src/app/[locale]/auth/login/page.tsx
+ M src/app/[locale]/auth/register/page.tsx
+ M src/app/[locale]/auth/reset-password/ResetPasswordSession.tsx
+ M src/app/[locale]/auth/reset-password/page.tsx
+ M src/app/[locale]/dashboard/page.tsx
+ M src/app/[locale]/dashboard/profile/page.tsx
+ M src/app/[locale]/dashboard/projects/[id]/page.tsx
+ M src/app/[locale]/dashboard/projects/page.tsx
+ M src/app/[locale]/layout.tsx
+ M src/app/[locale]/not-found.tsx
+ M src/app/[locale]/page.tsx
+ M src/app/globals.css
+ M src/app/robots.ts
+ M src/app/sitemap.ts
+ M src/components/brand/Logo.tsx
+ M src/components/nav/LanguageSwitcher.tsx
+ M src/components/nav/SiteHeader.tsx
+ M src/components/sections/BrandIntro.tsx
+ M src/components/sections/ContactCTA.tsx
+ M src/components/sections/Hero.tsx
+ M src/components/sections/Process.tsx
+ M src/components/sections/SectionShell.tsx
+ M src/components/sections/Services.tsx
+ M src/components/sections/SiteFooter.tsx
+ M src/components/sections/WhyEllixorrr.tsx
+ M src/components/sections/Work.tsx
+ M src/components/ui/FeedbackBanner.tsx
+ M src/components/ui/SubmitButton.tsx
+ M src/i18n/locales/en.ts
+ M src/i18n/locales/hi.ts
+ M src/i18n/locales/mr.ts
+ M src/lib/feedback.ts
+ M src/lib/site-config.ts
+ M src/lib/structured-data.ts
+ M src/lib/supabase/client.ts
+ M src/lib/supabase/proxy.ts
+ M src/lib/supabase/server.ts
+ M src/lib/validations.ts
+ M supabase/README.md
+ M tests/locales.test.ts
+?? .env.example
+?? DESIGN.md
+?? ELLIXORRR_BUSINESS_OPERATIONS_PLAYBOOK.md
+?? ELLIXORRR_FIRST_CUSTOMER_ONBOARDING_CHECKLIST.md
+?? ELLIXORRR_GO_LIVE_AND_FIRST_CUSTOMER_REPORT.md
+?? ELLIXORRR_PHASE_10_STAGING_FINALIZATION_REPORT.md
+?? ELLIXORRR_PHASE_3_BUSINESS_READINESS_REPORT.md
+?? ELLIXORRR_PHASE_6_INFRASTRUCTURE_READINESS_REPORT.md
+?? ELLIXORRR_PHASE_7_STAGING_PROVISIONING_REPORT.md
+?? ELLIXORRR_PHASE_8_OPERATIONAL_HARDENING_REPORT.md
+?? ELLIXORRR_PHASE_9_RELEASE_QUALIFICATION_REPORT.md
+?? ELLIXORRR_PRODUCTION_LAUNCH_REPORT.md
+?? ELLIXORRR_VISUAL_TRANSFORMATION_REPORT.md
+?? ELLIXORRR_WEBSITE_TRANSFORMATION_REPORT.md
+?? INCIDENT_RESPONSE_AND_RECOVERY.md
+?? PORTFOLIO_CONTENT_INVENTORY.md
+?? PRODUCT.md
+?? PRODUCTION_READINESS_CHECKLIST.md
+?? reports/THREE_ROLE_AUTHENTICATION_ARCHITECTURE_AUDIT.md
+?? reports/autonomous-session/BROWSER_INVENTORY.md
+?? reports/autonomous-session/CHATGPT_HANDOFFS/handoff-001-deployment-pipeline-audit.md
+?? reports/autonomous-session/DEPLOYMENT_FINDINGS.md
+?? reports/autonomous-session/PENDING_ACTIONS.md
+?? reports/autonomous-session/SESSION_STATE.md
+?? reports/autonomous-session/TASK_LOG.md
+?? reports/phase-10/BLOCKER_REGISTER.md
+?? reports/phase-10/DATABASE_RECOVERY_VERIFICATION.md
+?? reports/phase-10/FINAL_BLOCKER_AND_AUTHORIZATION_MATRIX.md
+?? reports/phase-10/FINAL_STAGING_ACCEPTANCE.md
+?? reports/phase-10/INITIAL_REVALIDATION.md
+?? reports/phase-10/MONITORING_AND_ALERTING_VERIFICATION.md
+?? reports/phase-10/PHASE10_SUMMARY.md
+?? reports/phase-10/PRODUCTION_ACCESS_QUALIFICATION.md
+?? reports/phase-10/RELEASE_INTEGRITY_VERIFICATION.md
+?? reports/phase-10/STAGING_EMAIL_DELIVERY_VERIFICATION.md
+?? reports/phase-10/STAGING_ENVIRONMENT_CONFIGURATION.md
+?? reports/phase-10/STAGING_METADATA_VERIFICATION.md
+?? reports/phase-10/STAGING_ROLLBACK_VERIFICATION.md
+?? reports/phase-11/COMMIT_PLAN.md
+?? reports/phase-11/GIT_INVENTORY_RECONCILIATION.md
+?? reports/phase-11/RELEASE_FILE_AUDIT.md
+?? reports/phase-11/RENDER_BRANCH_AND_AUTODEPLOY_AUDIT.md
+?? reports/phase-11/STAGING_BRANCH_PREPARATION.md
+?? reports/phase-11/STAGING_RELEASE_BRANCH_PLAN.md
+?? reports/phase-12/COMMIT_PLAN.md
+?? reports/phase-12/PRODUCTION_DEPLOYMENT_PROTECTION.md
+?? reports/phase-12/RELEASE_FILE_AUDIT.md
+?? reports/phase-12/STAGING_BRANCH_PREPARATION.md
+?? reports/phase-12/untracked-files.txt
+?? reports/phase-3/INITIAL_AUDIT.md
+?? reports/phase-3/axe-results.json
+?? reports/phase-3/phase8-interactions.json
+?? reports/phase-4/AUTH_EMAIL_READINESS.md
+?? reports/phase-4/DEPLOYMENT_RUNBOOK.md
+?? reports/phase-4/DOMAIN_SSL_EVIDENCE.md
+?? reports/phase-4/MONITORING_AND_DIAGNOSTICS.md
+?? reports/phase-4/RELEASE_AUDIT.md
+?? reports/phase-4/SEO_ANALYTICS_READINESS.md
+?? reports/phase-4/SUPABASE_READINESS.md
+?? reports/phase-4/browser-qa/admin-anon-desktop-full.png
+?? reports/phase-4/browser-qa/admin-anon-desktop-top.png
+?? reports/phase-4/browser-qa/admin-anon-mobile-full.png
+?? reports/phase-4/browser-qa/admin-anon-mobile-top.png
+?? reports/phase-4/browser-qa/auth-forgot-desktop-full.png
+?? reports/phase-4/browser-qa/auth-forgot-desktop-top.png
+?? reports/phase-4/browser-qa/auth-forgot-mobile-full.png
+?? reports/phase-4/browser-qa/auth-forgot-mobile-top.png
+?? reports/phase-4/browser-qa/auth-login-desktop-full.png
+?? reports/phase-4/browser-qa/auth-login-desktop-top.png
+?? reports/phase-4/browser-qa/auth-login-mobile-full.png
+?? reports/phase-4/browser-qa/auth-login-mobile-top.png
+?? reports/phase-4/browser-qa/auth-register-desktop-full.png
+?? reports/phase-4/browser-qa/auth-register-desktop-top.png
+?? reports/phase-4/browser-qa/auth-register-mobile-full.png
+?? reports/phase-4/browser-qa/auth-register-mobile-top.png
+?? reports/phase-4/browser-qa/auth-reset-desktop-full.png
+?? reports/phase-4/browser-qa/auth-reset-desktop-top.png
+?? reports/phase-4/browser-qa/auth-reset-mobile-full.png
+?? reports/phase-4/browser-qa/auth-reset-mobile-top.png
+?? reports/phase-4/browser-qa/axe-results.json
+?? reports/phase-4/browser-qa/contact-validation-390.png
+?? reports/phase-4/browser-qa/dashboard-anon-desktop-full.png
+?? reports/phase-4/browser-qa/dashboard-anon-desktop-top.png
+?? reports/phase-4/browser-qa/dashboard-anon-mobile-full.png
+?? reports/phase-4/browser-qa/dashboard-anon-mobile-top.png
+?? reports/phase-4/browser-qa/home-en-1024-full.png
+?? reports/phase-4/browser-qa/home-en-1024-top.png
+?? reports/phase-4/browser-qa/home-en-1440-full.png
+?? reports/phase-4/browser-qa/home-en-1440-top.png
+?? reports/phase-4/browser-qa/home-en-1920-full.png
+?? reports/phase-4/browser-qa/home-en-1920-top.png
+?? reports/phase-4/browser-qa/home-en-360-full.png
+?? reports/phase-4/browser-qa/home-en-360-top.png
+?? reports/phase-4/browser-qa/home-en-390-full.png
+?? reports/phase-4/browser-qa/home-en-390-top.png
+?? reports/phase-4/browser-qa/home-en-430-full.png
+?? reports/phase-4/browser-qa/home-en-430-top.png
+?? reports/phase-4/browser-qa/home-en-768-full.png
+?? reports/phase-4/browser-qa/home-en-768-top.png
+?? reports/phase-4/browser-qa/home-en-desktop-full.png
+?? reports/phase-4/browser-qa/home-en-desktop-top.png
+?? reports/phase-4/browser-qa/home-en-mobile-full.png
+?? reports/phase-4/browser-qa/home-en-mobile-top.png
+?? reports/phase-4/browser-qa/home-hi-desktop-full.png
+?? reports/phase-4/browser-qa/home-hi-desktop-top.png
+?? reports/phase-4/browser-qa/home-hi-mobile-full.png
+?? reports/phase-4/browser-qa/home-hi-mobile-top.png
+?? reports/phase-4/browser-qa/home-mr-desktop-full.png
+?? reports/phase-4/browser-qa/home-mr-desktop-top.png
+?? reports/phase-4/browser-qa/home-mr-mobile-full.png
+?? reports/phase-4/browser-qa/home-mr-mobile-top.png
+?? reports/phase-4/browser-qa/mobile-drawer-390.png
+?? reports/phase-4/browser-qa/not-found-desktop-full.png
+?? reports/phase-4/browser-qa/not-found-desktop-top.png
+?? reports/phase-4/browser-qa/not-found-mobile-full.png
+?? reports/phase-4/browser-qa/not-found-mobile-top.png
+?? reports/phase-4/browser-qa/qa-results.json
+?? reports/phase-4/browser-qa/run_axe_check.py
+?? reports/phase-4/browser-qa/section-about-1440.png
+?? reports/phase-4/browser-qa/section-contact-1440.png
+?? reports/phase-4/browser-qa/section-home-1440.png
+?? reports/phase-4/browser-qa/section-process-1440.png
+?? reports/phase-4/browser-qa/section-services-1440.png
+?? reports/phase-4/browser-qa/section-why-1440.png
+?? reports/phase-4/browser-qa/section-work-1440.png
+?? reports/phase-5/DEPLOYMENT_VERIFICATION.md
+?? reports/phase-5/FIRST_CUSTOMER_DRY_RUN.md
+?? reports/phase-5/GO_LIVE_AUDIT.md
+?? reports/phase-5/RELEASE_FILE_MANIFEST.md
+?? reports/phase-5/SUPABASE_FINAL_VERIFICATION.md
+?? reports/phase-6/ACCESS_AND_AUTHORIZATION_MATRIX.md
+?? reports/phase-6/BACKUP_AND_MONITORING_READINESS.md
+?? reports/phase-6/DEPLOYMENT_AND_ROLLBACK_DESIGN.md
+?? reports/phase-6/INFRASTRUCTURE_AUDIT.md
+?? reports/phase-6/LIVE_INFRASTRUCTURE_VERIFICATION.md
+?? reports/phase-6/RELEASE_ARTIFACT_VERIFICATION.md
+?? reports/phase-6/RELEASE_MANIFEST.md
+?? reports/phase-6/STAGING_ACCEPTANCE_REPORT.md
+?? reports/phase-6/STAGING_SETUP_RUNBOOK.md
+?? reports/phase-6/SUPABASE_ACCESS_AND_STAGING_RUNBOOK.md
+?? reports/phase-6/WORKING_TREE_BACKUP.md
+?? reports/phase-7/003_security_assertion_results.final.csv
+?? reports/phase-7/003_security_assertion_results.initial-failed.csv
+?? reports/phase-7/003_security_hardening.test.resultset.sql
+?? reports/phase-7/003_security_hardening.test.with-auth-fixtures.sql
+?? reports/phase-7/ACCESSIBILITY_AND_METADATA_AUDIT.md
+?? reports/phase-7/CORE_FLOW_ACCEPTANCE.md
+?? reports/phase-7/DATABASE_SECURITY_AND_DATA_VERIFICATION.md
+?? reports/phase-7/OPERATIONAL_READINESS_AND_PRODUCTION_ISOLATION.md
+?? reports/phase-7/RELEASE_INPUT_VERIFICATION.md
+?? reports/phase-7/STAGING_DML_GRANTS.sql
+?? reports/phase-7/STAGING_PROVISIONING_AND_DEPLOYMENT.md
+?? reports/phase-8/INITIAL_OPERATIONAL_REVALIDATION.md
+?? reports/phase-8/MONITORING_ALERTING_AND_SLO_REPORT.md
+?? reports/phase-8/PRODUCTION_READ_ONLY_PRELAUNCH_AUDIT.md
+?? reports/phase-8/RELEASE_CHANGE_CONTROL_AND_HANDOFF.md
+?? reports/phase-8/STAGING_BACKUP_AND_RESTORE_REHEARSAL.md
+?? reports/phase-8/STAGING_METADATA_AND_DOMAIN_ISOLATION.md
+?? reports/phase-8/STAGING_PASSWORD_RESET_EMAIL_VERIFICATION.md
+?? reports/phase-8/STAGING_REGRESSION_REPORT.md
+?? reports/phase-8/STAGING_ROLLBACK_REHEARSAL.md
+?? reports/phase-9/DATABASE_BACKUP_AND_RESTORE_CLOSURE.md
+?? reports/phase-9/FINAL_STAGING_REGRESSION.md
+?? reports/phase-9/INITIAL_REVALIDATION.md
+?? reports/phase-9/MONITORING_AND_ALERTING_CLOSURE.md
+?? reports/phase-9/PASSWORD_RESET_DELIVERY_CLOSURE.md
+?? reports/phase-9/PRODUCTION_FINAL_READ_ONLY_ASSESSMENT.md
+?? reports/phase-9/PRODUCTION_GO_NO_GO_MATRIX.md
+?? reports/phase-9/RELEASE_CANDIDATE_AND_GIT_RECONCILIATION.md
+?? reports/phase-9/STAGING_METADATA_ISOLATION_CORRECTION.md
+?? reports/phase-9/STAGING_ROLLBACK_CLOSURE.md
+?? reports/visual-transformation/BASELINE.md
+?? reports/visual-transformation/BROWSER_QA.md
+?? reports/visual-transformation/baseline/admin-anon-desktop-full.png
+?? reports/visual-transformation/baseline/admin-anon-desktop-top.png
+?? reports/visual-transformation/baseline/admin-anon-mobile-full.png
+?? reports/visual-transformation/baseline/admin-anon-mobile-top.png
+?? reports/visual-transformation/baseline/auth-forgot-desktop-full.png
+?? reports/visual-transformation/baseline/auth-forgot-desktop-top.png
+?? reports/visual-transformation/baseline/auth-forgot-mobile-full.png
+?? reports/visual-transformation/baseline/auth-forgot-mobile-top.png
+?? reports/visual-transformation/baseline/auth-login-desktop-full.png
+?? reports/visual-transformation/baseline/auth-login-desktop-top.png
+?? reports/visual-transformation/baseline/auth-login-mobile-full.png
+?? reports/visual-transformation/baseline/auth-login-mobile-top.png
+?? reports/visual-transformation/baseline/auth-register-desktop-full.png
+?? reports/visual-transformation/baseline/auth-register-desktop-top.png
+?? reports/visual-transformation/baseline/auth-register-mobile-full.png
+?? reports/visual-transformation/baseline/auth-register-mobile-top.png
+?? reports/visual-transformation/baseline/auth-reset-desktop-full.png
+?? reports/visual-transformation/baseline/auth-reset-desktop-top.png
+?? reports/visual-transformation/baseline/auth-reset-mobile-full.png
+?? reports/visual-transformation/baseline/auth-reset-mobile-top.png
+?? reports/visual-transformation/baseline/baseline-results.json
+?? reports/visual-transformation/baseline/dashboard-anon-desktop-full.png
+?? reports/visual-transformation/baseline/dashboard-anon-desktop-top.png
+?? reports/visual-transformation/baseline/dashboard-anon-mobile-full.png
+?? reports/visual-transformation/baseline/dashboard-anon-mobile-top.png
+?? reports/visual-transformation/baseline/home-en-1024-full.png
+?? reports/visual-transformation/baseline/home-en-1024-top.png
+?? reports/visual-transformation/baseline/home-en-1440-full.png
+?? reports/visual-transformation/baseline/home-en-1440-top.png
+?? reports/visual-transformation/baseline/home-en-1920-full.png
+?? reports/visual-transformation/baseline/home-en-1920-top.png
+?? reports/visual-transformation/baseline/home-en-360-full.png
+?? reports/visual-transformation/baseline/home-en-360-top.png
+?? reports/visual-transformation/baseline/home-en-390-full.png
+?? reports/visual-transformation/baseline/home-en-390-top.png
+?? reports/visual-transformation/baseline/home-en-430-full.png
+?? reports/visual-transformation/baseline/home-en-430-top.png
+?? reports/visual-transformation/baseline/home-en-768-full.png
+?? reports/visual-transformation/baseline/home-en-768-top.png
+?? reports/visual-transformation/baseline/home-en-desktop-full.png
+?? reports/visual-transformation/baseline/home-en-desktop-top.png
+?? reports/visual-transformation/baseline/home-en-mobile-full.png
+?? reports/visual-transformation/baseline/home-en-mobile-top.png
+?? reports/visual-transformation/baseline/home-hi-desktop-full.png
+?? reports/visual-transformation/baseline/home-hi-desktop-top.png
+?? reports/visual-transformation/baseline/home-hi-mobile-full.png
+?? reports/visual-transformation/baseline/home-hi-mobile-top.png
+?? reports/visual-transformation/baseline/home-mr-desktop-full.png
+?? reports/visual-transformation/baseline/home-mr-desktop-top.png
+?? reports/visual-transformation/baseline/home-mr-mobile-full.png
+?? reports/visual-transformation/baseline/home-mr-mobile-top.png
+?? reports/visual-transformation/baseline/mobile-drawer-390.png
+?? reports/visual-transformation/baseline/not-found-desktop-full.png
+?? reports/visual-transformation/baseline/not-found-desktop-top.png
+?? reports/visual-transformation/baseline/not-found-mobile-full.png
+?? reports/visual-transformation/baseline/not-found-mobile-top.png
+?? reports/visual-transformation/baseline/section-about-1440.png
+?? reports/visual-transformation/baseline/section-contact-1440.png
+?? reports/visual-transformation/baseline/section-home-1440.png
+?? reports/visual-transformation/baseline/section-process-1440.png
+?? reports/visual-transformation/baseline/section-services-1440.png
+?? reports/visual-transformation/baseline/section-why-1440.png
+?? reports/visual-transformation/baseline/section-work-1440.png
+?? reports/visual-transformation/qa/admin-anon-desktop-full.png
+?? reports/visual-transformation/qa/admin-anon-desktop-top.png
+?? reports/visual-transformation/qa/admin-anon-mobile-full.png
+?? reports/visual-transformation/qa/admin-anon-mobile-top.png
+?? reports/visual-transformation/qa/auth-forgot-desktop-full.png
+?? reports/visual-transformation/qa/auth-forgot-desktop-top.png
+?? reports/visual-transformation/qa/auth-forgot-mobile-full.png
+?? reports/visual-transformation/qa/auth-forgot-mobile-top.png
+?? reports/visual-transformation/qa/auth-login-desktop-full.png
+?? reports/visual-transformation/qa/auth-login-desktop-top.png
+?? reports/visual-transformation/qa/auth-login-mobile-full.png
+?? reports/visual-transformation/qa/auth-login-mobile-top.png
+?? reports/visual-transformation/qa/auth-register-desktop-full.png
+?? reports/visual-transformation/qa/auth-register-desktop-top.png
+?? reports/visual-transformation/qa/auth-register-mobile-full.png
+?? reports/visual-transformation/qa/auth-register-mobile-top.png
+?? reports/visual-transformation/qa/auth-reset-desktop-full.png
+?? reports/visual-transformation/qa/auth-reset-desktop-top.png
+?? reports/visual-transformation/qa/auth-reset-mobile-full.png
+?? reports/visual-transformation/qa/auth-reset-mobile-top.png
+?? reports/visual-transformation/qa/contact-validation-390.png
+?? reports/visual-transformation/qa/dashboard-anon-desktop-full.png
+?? reports/visual-transformation/qa/dashboard-anon-desktop-top.png
+?? reports/visual-transformation/qa/dashboard-anon-mobile-full.png
+?? reports/visual-transformation/qa/dashboard-anon-mobile-top.png
+?? reports/visual-transformation/qa/home-en-1024-full.png
+?? reports/visual-transformation/qa/home-en-1024-top.png
+?? reports/visual-transformation/qa/home-en-1440-full.png
+?? reports/visual-transformation/qa/home-en-1440-top.png
+?? reports/visual-transformation/qa/home-en-1920-full.png
+?? reports/visual-transformation/qa/home-en-1920-top.png
+?? reports/visual-transformation/qa/home-en-360-full.png
+?? reports/visual-transformation/qa/home-en-360-top.png
+?? reports/visual-transformation/qa/home-en-390-full.png
+?? reports/visual-transformation/qa/home-en-390-top.png
+?? reports/visual-transformation/qa/home-en-430-full.png
+?? reports/visual-transformation/qa/home-en-430-top.png
+?? reports/visual-transformation/qa/home-en-768-full.png
+?? reports/visual-transformation/qa/home-en-768-top.png
+?? reports/visual-transformation/qa/home-en-desktop-full.png
+?? reports/visual-transformation/qa/home-en-desktop-top.png
+?? reports/visual-transformation/qa/home-en-mobile-full.png
+?? reports/visual-transformation/qa/home-en-mobile-top.png
+?? reports/visual-transformation/qa/home-hi-desktop-full.png
+?? reports/visual-transformation/qa/home-hi-desktop-top.png
+?? reports/visual-transformation/qa/home-hi-mobile-full.png
+?? reports/visual-transformation/qa/home-hi-mobile-top.png
+?? reports/visual-transformation/qa/home-mr-desktop-full.png
+?? reports/visual-transformation/qa/home-mr-desktop-top.png
+?? reports/visual-transformation/qa/home-mr-mobile-full.png
+?? reports/visual-transformation/qa/home-mr-mobile-top.png
+?? reports/visual-transformation/qa/login-error-final.png
+?? reports/visual-transformation/qa/mobile-drawer-390.png
+?? reports/visual-transformation/qa/not-found-desktop-full.png
+?? reports/visual-transformation/qa/not-found-desktop-top.png
+?? reports/visual-transformation/qa/not-found-mobile-full.png
+?? reports/visual-transformation/qa/not-found-mobile-top.png
+?? reports/visual-transformation/qa/qa-results.json
+?? reports/visual-transformation/qa/section-about-1440.png
+?? reports/visual-transformation/qa/section-contact-1440.png
+?? reports/visual-transformation/qa/section-home-1440.png
+?? reports/visual-transformation/qa/section-process-1440.png
+?? reports/visual-transformation/qa/section-services-1440.png
+?? reports/visual-transformation/qa/section-why-1440.png
+?? reports/visual-transformation/qa/section-work-1440.png
+?? scripts/__pycache__/capture_visual_qa.cpython-312.pyc
+?? scripts/capture_visual_baseline.py
+?? scripts/capture_visual_qa.py
+?? scripts/phase6_release_snapshot.py
+?? src/components/portals/PortalChrome.tsx
+?? src/components/ui/AuthShell.tsx
+?? src/lib/portal-labels.ts
+?? src/lib/services.ts
+?? src/lib/supabase/env.ts
+?? tests/admin-validation.test.ts
+?? tests/contact-consistency.test.ts
+?? tests/first-customer-lifecycle.test.ts
+?? tests/portal-labels.test.ts
+?? tests/profile-action.test.ts
+?? tests/seo.test.ts
+?? tests/services.test.ts
+?? tests/supabase-env.test.ts
+

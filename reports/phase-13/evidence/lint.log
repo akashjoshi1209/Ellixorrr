@@ -1,0 +1,8 @@
+﻿corepack.cmd : $ eslint
+At line:1 char:354
++ ... l\Temp\opencode\ellixorrr-phase13'; & corepack pnpm lint 2>&1 | Tee-O ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ($ eslint:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

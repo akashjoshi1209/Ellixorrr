@@ -1,0 +1,70 @@
+{
+  "base_url": "http://localhost:3002",
+  "results": {
+    "close_button_restores_focus": "Open menu",
+    "nav_link_restores_focus": "Open menu",
+    "nav_link_active_element": {
+      "tag": "BUTTON",
+      "label": "Open menu",
+      "text": ""
+    },
+    "drawer_closed_after_nav": true,
+    "en_h1_metrics": {
+      "fontSize": "120px",
+      "lineHeight": "117.6px",
+      "fontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif"
+    },
+    "en_aria_current": [
+      {
+        "text": "ENEnglish",
+        "href": "/en",
+        "hreflang": "en",
+        "value": "page"
+      },
+      {
+        "text": "English",
+        "href": "/en",
+        "hreflang": "en",
+        "value": "page"
+      }
+    ],
+    "hi_h1_metrics": {
+      "fontSize": "120px",
+      "lineHeight": "134.4px",
+      "fontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif"
+    },
+    "hi_aria_current": [
+      {
+        "text": "हिंहिन्दी",
+        "href": "/hi",
+        "hreflang": "hi",
+        "value": "page"
+      },
+      {
+        "text": "हिन्दी",
+        "href": "/hi",
+        "hreflang": "hi",
+        "value": "page"
+      }
+    ],
+    "mr_h1_metrics": {
+      "fontSize": "120px",
+      "lineHeight": "134.4px",
+      "fontFamily": "\"Space Grotesk Variable\", \"Noto Sans Devanagari Variable\", ui-sans-serif, system-ui, sans-serif"
+    },
+    "mr_aria_current": [
+      {
+        "text": "मरमराठी",
+        "href": "/mr",
+        "hreflang": "mr",
+        "value": "page"
+      },
+      {
+        "text": "मराठी",
+        "href": "/mr",
+        "hreflang": "mr",
+        "value": "page"
+      }
+    ]
+  }
+}
