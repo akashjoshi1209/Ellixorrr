@@ -12,6 +12,7 @@ import { MotionProvider } from "@/components/motion/MotionProvider";
 import { GoogleTagManager } from "@next/third-parties/google";
 import { absoluteRootUrl, absoluteUrl } from "@/lib/site-config";
 import { buildGraph } from "@/lib/structured-data";
+import { Analytics } from "@vercel/analytics/next";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -90,6 +91,7 @@ export default async function LocaleLayout({
       <body className="flex min-h-full flex-col">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-bone focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-charcoal">Skip to main content</a>
         {gtmId && <GoogleTagManager gtmId={gtmId} />}
+        <Analytics />
         {/* Structured data — only facts defined by the brief; no invented
             address, phone, rating or awards until real ones exist.
             Each entity is rendered as its own JSON-LD block. */}
