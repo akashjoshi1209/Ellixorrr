@@ -201,6 +201,8 @@ const hi: Dictionary = {
     navTitle: "नेविगेट करें",
     langTitle: "भाषा",
     channelsTitle: "संपर्क",
+    privacy: "गोपनीयता नीति",
+    terms: "सेवा की शर्तें",
     rights: "सर्वाधिकार सुरक्षित।",
   },
   auth: {

@@ -19,6 +19,11 @@ const navTargets = [
   { id: "contact", key: "contact" },
 ] as const;
 
+const legalTargets = [
+  { href: "/privacy", key: "privacy" },
+  { href: "/terms", key: "terms" },
+] as const;
+
 export function SiteFooter({ locale, dict }: SiteFooterProps) {
   return (
     <footer className="border-t border-bone/10 bg-forest">
@@ -112,6 +117,22 @@ export function SiteFooter({ locale, dict }: SiteFooterProps) {
               </li>
             </ul>
           </div>
+
+          {/* Legal */}
+          <nav className="md:col-span-12" aria-label="Legal">
+            <ul className="flex flex-wrap gap-6 text-sm text-bone/60">
+              {legalTargets.map(({ href, key }) => (
+                <li key={key}>
+                  <Link
+                    href={`/${locale}${href}`}
+                    className="transition-colors hover:text-bone focus-visible:text-bone"
+                  >
+                    {dict.footer[key] ?? key}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
 
         <div className="mt-16 flex flex-col gap-3 border-t border-bone/10 pt-6 text-xs text-bone/55 sm:flex-row sm:items-center sm:justify-between">

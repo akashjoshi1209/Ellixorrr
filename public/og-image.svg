@@ -1,14 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#06110c" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#06110c" stop-opacity="0"/>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000001"/>
+      <stop offset="50%" style="stop-color:#04160F"/>
+      <stop offset="100%" style="stop-color:#A21C1F"/>
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f1f0eb"/>
+      <stop offset="50%" style="stop-color:#a31c1b"/>
+      <stop offset="100%" style="stop-color:#2ecc71"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="630" fill="#171717"/>
-  <ellipse cx="1000" cy="100" rx="400" ry="250" fill="url(#glow)"/>
-  <text x="120" y="330" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="56" font-weight="700" fill="#f1f0eb" letter-spacing="-0.02em">ELLIXORRR</text>
-  <text x="120" y="400" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="24" font-weight="400" fill="#f1f0eb" opacity="0.7" letter-spacing="0.01em">Websites &middot; Applications &middot; Automations &middot; Custom Solutions</text>
-  <rect x="120" y="460" width="4" height="40" fill="#a31c1b"/>
-  <text x="140" y="490" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="400" fill="#f1f0eb" opacity="0.6">Premium technology execution</text>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.03" stroke="#f1f0eb" stroke-width="1">
+    <line x1="0" y1="0" x2="1200" y2="630"/>
+    <line x1="0" y1="630" x2="1200" y2="0"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="900" cy="100" r="200" fill="#a31c1b" opacity="0.1"/>
+  <circle cx="300" cy="530" r="150" fill="#2ecc71" opacity="0.08"/>
+  
+  <!-- Logo mark -->
+  <g transform="translate(100, 120)">
+    <path d="M0,80 C0,35.8 35.8,0 80,0 L80,80 Z" fill="none" stroke="#f1f0eb" stroke-width="4"/>
+    <text x="40" y="55" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="#f1f0eb" text-anchor="middle">E</text>
+  </g>
+  
+  <!-- Brand name -->
+  <text x="100" y="220" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="#f1f0eb" letter-spacing="0.18em">ELLIXORRR</text>
+  
+  <!-- Tagline -->
+  <text x="100" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#f1f0eb" fill-opacity="0.55" letter-spacing="0.22em">SAAS &amp; TECHNOLOGY AGENCY</text>
+  
+  <!-- Main headline -->
+  <text x="100" y="360" font-family="system-ui, sans-serif" font-size="56" font-weight="700" fill="url(#textGradient)" line-height="1.1">
+    <tspan x="100" dy="0">Earn more.</tspan>
+    <tspan x="100" dy="64">Run simpler.</tspan>
+  </text>
+  
+  <!-- Description -->
+  <text x="100" y="460" font-family="system-ui, sans-serif" font-size="18" fill="#f1f0eb" fill-opacity="0.7" width="400">
+    Ellixorrr builds websites, applications, automations and custom solutions around how your business actually works.
+  </text>
+  
+  <!-- CTA -->
+  <rect x="100" y="510" width="280" height="56" rx="28" fill="#f1f0eb"/>
+  <text x="240" y="548" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#171717" text-anchor="middle">Start a project</text>
+  
+  <!-- Bottom attribution -->
+  <text x="100" y="590" font-family="system-ui, sans-serif" font-size="12" fill="#f1f0eb" fill-opacity="0.4" letter-spacing="0.28em">ELLIXORRR</text>
 </svg>

@@ -202,6 +202,8 @@ const en = {
     navTitle: "Navigate",
     langTitle: "Language",
     channelsTitle: "Contact",
+    privacy: "Privacy Policy",
+    terms: "Terms of Service",
     rights: "All rights reserved.",
   },
   auth: {

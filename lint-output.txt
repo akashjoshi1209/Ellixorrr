@@ -1,0 +1,61 @@
+﻿pnpm.exe : $ eslint
+At C:\Users\joshi\AppData\Roaming\npm\pnpm.ps1:14 char:3
++   & "$basedir/node_modules/pnpm/pnpm.exe"   $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ($ eslint:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+C:\Users\joshi\ellixorrr\design-review.mjs
+  710:41  warning  'issues' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\joshi\ellixorrr\src\app\[locale]\privacy\page.tsx
+  38:9   warning  'dict' is assigned a value but never used                                                   @typescript-eslint/no-unused-vars
+  41:56  error    Do not pass children as props. Instead, nest children between the opening and closing tags  react/no-children-prop
+  58:30  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+  58:33  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+  58:36  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+  58:39  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+  58:42  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+  58:46  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+
+C:\Users\joshi\ellixorrr\src\app\[locale]\terms\page.tsx
+   39:9   warning  'dict' is assigned a value but never used                                                   @typescript-eslint/no-unused-vars
+   42:56  error    Do not pass children as props. Instead, nest children between the opening and closing tags  react/no-children-prop
+   59:64  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+   59:69  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+   59:86  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+   59:95  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+   60:68  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+   60:74  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+   71:20  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+   71:39  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+   71:44  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+   71:54  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+  143:84  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+  143:90  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                             react/no-unescaped-entities
+
+C:\Users\joshi\ellixorrr\src\components\animation\MagneticButton.tsx
+  64:24  warning  'e' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\joshi\ellixorrr\src\components\animation\useAnime.ts
+  14:15  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  14:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  24:16  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  25:15  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  81:16  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  82:16  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\joshi\ellixorrr\src\components\sections\Work.tsx
+  27:47  warning  'index' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\joshi\ellixorrr\src\components\three\animations\HeroBackground.tsx
+  195:18  warning  The ref value 'mountRef.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'mountRef.current' to a variable inside the effect, and use that variable in the cleanup function  react-hooks/exhaustive-deps
+
+C:\Users\joshi\ellixorrr\src\components\threeui\EmeraldHorizonBackground.tsx
+  1:1  warning  Unused eslint-disable directive (no problems were reported from 'prefer-const')
+
+Γ£û 33 problems (26 errors, 7 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
+[ELIFECYCLE] Command failed with exit code 1.

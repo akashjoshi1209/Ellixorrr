@@ -1,5 +1,7 @@
-import { Reveal } from "@/components/motion/Reveal";
+"use client";
+
 import { EyebrowRule, SectionShell } from "@/components/sections/SectionShell";
+import { ScrollReveal, StaggerContainer } from "@/components/animation/ScrollReveal";
 import type { Dictionary } from "@/i18n/types";
 
 type BrandIntroProps = {
@@ -9,20 +11,22 @@ type BrandIntroProps = {
 /** Brand introduction on the forest surface — what Ellixorrr does and why. */
 export function BrandIntro({ dict }: BrandIntroProps) {
   return (
-    <SectionShell id="about" index="01" surface="forest" aria-label={dict.intro.eyebrow}>
+    <SectionShell id="about" surface="forest" aria-label={dict.intro.eyebrow}>
       <div className="grid gap-12 md:grid-cols-12 md:gap-8">
         <div className="md:col-span-7">
-          <Reveal>
-            <EyebrowRule eyebrow={dict.intro.eyebrow} />
+          <ScrollReveal delay={100} translateY={40}>
+            <EyebrowRule eyebrow={dict.intro.eyebrow} showRule={false} />
             <h2 className="display-lg mt-6 max-w-3xl">{dict.intro.title}</h2>
-          </Reveal>
+          </ScrollReveal>
         </div>
         <div className="md:col-span-5 md:pt-2">
-          {dict.intro.paragraphs.map((paragraph, index) => (
-            <Reveal key={index} delay={0.08 * (index + 1)}>
-              <p className="mb-6 text-base leading-relaxed text-bone/70">{paragraph}</p>
-            </Reveal>
-          ))}
+          <StaggerContainer staggerDelay={150} startDelay={200} direction="vertical">
+            {dict.intro.paragraphs.map((paragraph, index) => (
+              <p key={index} className="mb-6 text-base leading-relaxed text-bone/70">
+                {paragraph}
+              </p>
+            ))}
+          </StaggerContainer>
         </div>
       </div>
     </SectionShell>

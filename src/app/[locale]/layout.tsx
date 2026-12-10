@@ -106,12 +106,6 @@ export default async function LocaleLayout({
             }}
           />
         ))}
-        <a
-          href="#home"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-bone focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-charcoal"
-        >
-          {dict.nav.home}
-        </a>
         <MotionProvider>
           <SiteHeader locale={locale as Locale} dict={dict} />
           <main className="flex-1">{children}</main>

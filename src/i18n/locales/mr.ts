@@ -199,6 +199,8 @@ const mr: Dictionary = {
     navTitle: "नेव्हिगेट करा",
     langTitle: "भाषा",
     channelsTitle: "संपर्क",
+    privacy: "गोपनीयता धोरण",
+    terms: "सेवा अटी",
     rights: "सर्व हक्क राखीव.",
   },
   auth: {
