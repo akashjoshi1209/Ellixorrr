@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import type { User } from "@supabase/supabase-js";
+import { auth } from "@clerk/nextjs/server";
 import {
   isLocale,
   negotiateLocale,
@@ -85,6 +86,30 @@ function copyCookies(source: NextResponse, target: NextResponse): void {
   }
 }
 
+/**
+ * Clerk public routes that don't require authentication
+ */
+const CLERK_PUBLIC_ROUTES = new Set([
+  "/",
+  "/sign-in",
+  "/sign-up",
+  "/api/webhook",
+  "/api/stripe",
+]);
+
+/**
+ * Check if a path matches a Clerk public route pattern
+ */
+function isClerkPublicRoute(pathname: string): boolean {
+  for (const route of CLERK_PUBLIC_ROUTES) {
+    if (route === "/") continue;
+    const pattern = route.replace("(.*)", ".*");
+    const regex = new RegExp(`^${pattern}$`);
+    if (regex.test(pathname)) return true;
+  }
+  return pathname === "/";
+}
+
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const method = request.method;
@@ -111,7 +136,28 @@ export async function proxy(request: NextRequest) {
   }
 
   // ------------------------------------------------------------------
-  // 2. Supabase cookie/session refresh.
+  // 2. Clerk auth check for protected routes
+  // ------------------------------------------------------------------
+  const barePath = stripLocalePrefix(pathname);
+  if (!isClerkPublicRoute(barePath)) {
+    try {
+      const { userId } = await auth();
+      if (!userId) {
+        // Redirect to sign-in with locale prefix
+        const signInUrl = new URL(`/${locale}/sign-in`, request.url);
+        signInUrl.searchParams.set("redirect_url", pathname);
+        return NextResponse.redirect(signInUrl);
+      }
+    } catch {
+      // If auth check fails, redirect to sign-in
+      const signInUrl = new URL(`/${locale}/sign-in`, request.url);
+      signInUrl.searchParams.set("redirect_url", pathname);
+      return NextResponse.redirect(signInUrl);
+    }
+  }
+
+  // ------------------------------------------------------------------
+  // 3. Supabase cookie/session refresh.
   //
   //    This MUST run for locale-prefixed routes as well — otherwise the
   //    auth cookies are never refreshed and the routes rendered below the
@@ -150,11 +196,10 @@ export async function proxy(request: NextRequest) {
   }
 
   // ------------------------------------------------------------------
-  // 3. Optimistic redirects based on auth state only.
+  // 4. Optimistic redirects based on auth state only.
   //    Authorization itself is enforced independently in server-side
   //    handlers and by Supabase RLS — never here.
   // ------------------------------------------------------------------
-  const barePath = stripLocalePrefix(pathname);
 
   if (method === "GET" || method === "HEAD") {
     // Redirect signed-in users away from the auth pages they no longer need.

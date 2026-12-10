@@ -13,6 +13,7 @@ import { GoogleTagManager } from "@next/third-parties/google";
 import { absoluteRootUrl, absoluteUrl } from "@/lib/site-config";
 import { buildGraph } from "@/lib/structured-data";
 import { Analytics } from "@vercel/analytics/next";
+import { ClerkProvider } from "@clerk/nextjs";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -108,11 +109,13 @@ export default async function LocaleLayout({
             }}
           />
         ))}
-        <MotionProvider>
-          <SiteHeader locale={locale as Locale} dict={dict} />
-          <main className="flex-1">{children}</main>
-        </MotionProvider>
-        <SiteFooter locale={locale as Locale} dict={dict} />
+        <ClerkProvider>
+          <MotionProvider>
+            <SiteHeader locale={locale as Locale} dict={dict} />
+            <main className="flex-1">{children}</main>
+          </MotionProvider>
+          <SiteFooter locale={locale as Locale} dict={dict} />
+        </ClerkProvider>
         <div className="noise-overlay" aria-hidden="true" />
         {/* Entrance animations start hidden via inline styles; without JS
             nothing would ever reveal them. Force content visible instead. */}

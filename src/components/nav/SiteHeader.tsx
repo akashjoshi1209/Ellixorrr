@@ -5,9 +5,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X, User, LogOut } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
 import { LanguageSwitcher } from "@/components/nav/LanguageSwitcher";
-import { logoutAction } from "@/actions/auth";
-import { createBrowserClient } from "@/lib/supabase/client";
-import type { Session } from "@supabase/supabase-js";
+import { SignInButton, SignUpButton, UserButton, useUser } from "@clerk/nextjs";
 import type { Dictionary } from "@/i18n/types";
 import type { Locale } from "@/i18n/config";
 
@@ -27,60 +25,23 @@ const sectionLinks = [
 export function SiteHeader({ locale, dict }: SiteHeaderProps) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const [isAuthenticated, setIsAuthenticated] = useState(false);
-  const [profileHref, setProfileHref] = useState(`/${locale}/dashboard`);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
   const firstLinkRef = useRef<HTMLAnchorElement>(null);
   const drawerRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
   const isHome = (pathname || "").replace(/\/$/, "") === `/${locale}`;
+  const { user, isLoaded, isSignedIn } = useUser();
 
   // Section links remain in-page on the homepage and point back to the
   // localized homepage from every other route.
   const sectionHref = (id: string) => (isHome ? `#${id}` : `/${locale}#${id}`);
 
-  // The session is read from the browser Supabase client so the header
-  // reflects the real auth state. The publishable key is the only key the
-  // browser ever sees — the service-role key stays server-side. The profile
-  // row is read through RLS to choose the correct destination for admins.
   useEffect(() => {
-    const supabase = createBrowserClient();
-    let active = true;
-    const dashboardHref = `/${locale}/dashboard`;
-
-    const applySession = async (session: Session | null) => {
-      setIsAuthenticated(Boolean(session));
-      if (!session?.user) {
-        setProfileHref(dashboardHref);
-        return;
-      }
-
-      const { data: profile } = await supabase
-        .from("profiles")
-        .select("role")
-        .eq("id", session.user.id)
-        .maybeSingle();
-
-      if (!active) return;
-      setProfileHref(profile?.role === "admin" ? `/${locale}/admin` : dashboardHref);
-    };
-
-    void supabase.auth.getSession().then(({ data }) => {
-      void applySession(data.session);
-    });
-
-    const {
-      data: { subscription },
-    } = supabase.auth.onAuthStateChange((_event, session) => {
-      if (!active) return;
-      void applySession(session);
-    });
-
-    return () => {
-      active = false;
-      subscription.unsubscribe();
-    };
-  }, [locale]);
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -139,10 +100,8 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
     window.requestAnimationFrame(() => menuButtonRef.current?.focus());
   }, []);
 
-  const handleLogout = async () => {
-    // The action signs the session out and redirects to the localized
-    // homepage itself — no client-side navigation is needed.
-    await logoutAction(locale);
+  const handleSignOut = () => {
+    // Clerk handles sign-out via the UserButton component
   };
 
   return (
@@ -172,30 +131,34 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
         <div className="hidden items-center gap-4 lg:flex">
           <LanguageSwitcher locale={locale} label={dict.nav.language} />
 
-          {isAuthenticated ? (
+          {isLoaded && isSignedIn ? (
             <>
               <a
-                href={profileHref}
+                href={`/${locale}/dashboard`}
                 className="inline-flex items-center rounded-full bg-bone px-4 py-2 text-sm font-semibold text-charcoal transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone"
               >
                 <User className="h-4 w-4 mr-2" aria-hidden="true" />
                 {dict.auth.myProfile}
               </a>
-              <button
-                onClick={handleLogout}
-                className="inline-flex items-center rounded-full bg-bone px-4 py-2 text-sm font-semibold text-charcoal transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone"
-              >
-                <LogOut className="h-4 w-4" aria-hidden="true" />
-                {dict.auth.logout}
-              </button>
+              <UserButton />
             </>
           ) : (
-            <a
-              href={sectionHref("contact")}
-              className="rounded-full bg-bone px-4 py-2 text-sm font-semibold text-charcoal transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone"
-            >
-              {dict.nav.cta}
-            </a>
+            <>
+              <SignInButton
+                mode="modal"
+              >
+                <span className="rounded-full bg-bone px-4 py-2 text-sm font-semibold text-charcoal transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
+                  {dict.nav.cta}
+                </span>
+              </SignInButton>
+              <SignUpButton
+                mode="modal"
+              >
+                <span className="inline-flex items-center rounded-full bg-bone px-4 py-2 text-sm font-semibold text-charcoal transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
+                  {dict.nav.cta}
+                </span>
+              </SignUpButton>
+            </>
           )}
         </div>
 
@@ -252,23 +215,17 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
           <div className="mt-8 flex flex-col gap-6 px-gutter">
             <LanguageSwitcher locale={locale} label={dict.nav.languageMobile} />
 
-            {isAuthenticated ? (
+            {isLoaded && isSignedIn ? (
               <>
                 <a
-                  href={profileHref}
+                  href={`/${locale}/dashboard`}
                   onClick={close}
                   className="inline-flex w-fit items-center gap-2 rounded-full bg-bone px-5 py-2.5 text-sm font-semibold text-charcoal"
                 >
                   <User className="h-4 w-4" aria-hidden="true" />
                   {dict.auth.myProfile}
                 </a>
-                <button
-                  onClick={handleLogout}
-                  className="inline-flex w-fit items-center gap-2 rounded-full bg-bone px-5 py-2.5 text-sm font-semibold text-charcoal"
-                >
-                  <LogOut className="h-4 w-4" aria-hidden="true" />
-                  {dict.auth.logout}
-                </button>
+                <UserButton />
               </>
             ) : (
               <a
