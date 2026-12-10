@@ -12,6 +12,7 @@ import { MotionProvider } from "@/components/motion/MotionProvider";
 import { GoogleTagManager } from "@next/third-parties/google";
 import { absoluteRootUrl, absoluteUrl } from "@/lib/site-config";
 import { buildGraph } from "@/lib/structured-data";
+import { Analytics } from "@vercel/analytics/next";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -117,6 +118,7 @@ export default async function LocaleLayout({
         <noscript>
           <style>{`.motion-reveal{opacity:1!important;transform:none!important}`}</style>
         </noscript>
+        <Analytics />
       </body>
     </html>
   );
