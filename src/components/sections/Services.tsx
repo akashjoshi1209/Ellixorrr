@@ -24,7 +24,7 @@ export function Services({ dict }: ServicesProps) {
         {dict.services.items.map((service, index) => {
           const Icon = icons[index];
           return (
-            <li key={service.name} className="border-b border-bone/10 group relative">
+            <div key={service.name} className="border-b border-bone/10 group relative">
               <div className="grid items-start gap-4 px-2 py-10 transition-colors duration-300 group-hover:bg-bone/[0.03] md:grid-cols-12 md:gap-6 md:px-4">
                 <div className="flex items-center gap-4 md:col-span-4">
                   <span
@@ -52,7 +52,7 @@ export function Services({ dict }: ServicesProps) {
                   />
                 </div>
               </div>
-            </li>
+            </div>
           );
         })}
       </StaggerContainer>

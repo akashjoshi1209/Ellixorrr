@@ -22,7 +22,7 @@ export function Process({ dict }: ProcessProps) {
 
         <StaggerContainer staggerDelay={150} startDelay={200} direction="vertical" className="md:col-span-8 space-y-6">
           {dict.process.steps.map((step, index) => (
-            <li key={step.title} className="flex gap-6 border-t border-bone/10 py-8 last:border-b md:gap-10 md:py-10">
+            <div key={step.title} className="flex gap-6 border-t border-bone/10 py-8 last:border-b md:gap-10 md:py-10">
               <span
                 aria-hidden="true"
                 className="ghost-numeral shrink-0 text-[clamp(2.5rem,5vw,4.5rem)]"
@@ -36,7 +36,7 @@ export function Process({ dict }: ProcessProps) {
                   {step.description}
                 </p>
               </div>
-            </li>
+            </div>
           ))}
         </StaggerContainer>
       </div>

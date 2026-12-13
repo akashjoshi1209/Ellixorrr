@@ -169,7 +169,7 @@ export function ContactCTA({ dict, locale }: ContactCTAProps) {
           </a>
         </StaggerContainer>
 
-        <ScrollReveal delay={300} translateY={40} className="mt-14 max-w-2xl">
+        <ScrollReveal delay={300} translateY={40} className="mt-14 max-w-4xl">
           <h3 className="display-md mb-6">{dict.contact.form.title}</h3>
           <FeedbackBanner dict={dict} error={error || submissionError} success={message || submissionSuccess} />
           <form ref={formRef} onSubmit={handleSubmit} noValidate>

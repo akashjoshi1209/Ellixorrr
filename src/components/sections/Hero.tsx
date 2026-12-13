@@ -4,7 +4,6 @@ import { ArrowUpRight } from "lucide-react";
 import { HeroEntrance } from "@/components/motion/HeroEntrance";
 import { HeroBackground } from "@/components/three/animations/HeroBackground";
 import { MagneticButton } from "@/components/animation/MagneticButton";
-import { usePrefersReducedMotion } from "@/components/motion/usePrefersReducedMotion";
 import type { Dictionary } from "@/i18n/types";
 
 type HeroProps = {
@@ -17,43 +16,36 @@ type HeroProps = {
  * Headline is visible immediately; animations respect prefers-reduced-motion.
  */
 export function Hero({ dict }: HeroProps) {
-  const prefersReducedMotion = usePrefersReducedMotion();
-
   return (
     <section
       id="home"
       aria-label={dict.hero.eyebrow}
-      className="relative flex min-h-svh flex-col justify-center overflow-hidden"
+      className="relative flex min-h-svh flex-col justify-start overflow-hidden"
       style={{
         background: "linear-gradient(155deg, #000001 20%, #04160F 65%, #A21C1F 100%)",
       }}
     >
-      {/* Three.js animated background — disabled on mobile and when reduced motion */}
-      {!prefersReducedMotion && (
-        <>
-          <HeroBackground />
-          {/* Decorative layer: fine grid + forest atmosphere */}
-          <div aria-hidden="true" className="absolute inset-0 grid-texture" />
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 forest-glow [--glow-x:78%] [--glow-y:8%]"
-          />
-        </>
-      )}
+      {/* Three.js animated background — disabled on mobile and when reduced motion */} <HeroBackground />
+      {/* Decorative layer: fine grid + forest atmosphere */}
+      <div aria-hidden="true" className="absolute inset-0 grid-texture" />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 forest-glow [--glow-x:78%] [--glow-y:8%]"
+      />
 
       {/* Content */}
-      <div className="relative mx-auto w-full max-w-7xl px-gutter pb-16 pt-40 md:pb-24 md:pt-48">
+      <div className="relative mx-auto w-full max-w-7xl px-gutter pb-16 pt-24 md:pb-24 md:pt-32">
         <h1 className="display-xl mt-8 max-w-5xl">
           {/* First line visible immediately */}
           <span className="block flex items-center gap-4">
-            <span style={{ color: "#a31c1b" }}>Earn</span>
+            <span style={{ color: "#c93534" }}>Earn</span>
             <span>more.</span>
           </span>
           {/* Second line with subtle entrance */}
           <HeroEntrance delay={0.12}>
             <span className="mt-1 block flex items-center gap-4">
               <span>Run</span>
-              <span style={{ color: "#2ecc71" }}>simpler.</span>
+              <span style={{ color: "#c93534" }}>simpler.</span>
             </span>
           </HeroEntrance>
         </h1>

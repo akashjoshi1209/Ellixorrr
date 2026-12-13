@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { Menu, X, User, LogOut } from "lucide-react";
+import { Menu, X, User } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
 import { LanguageSwitcher } from "@/components/nav/LanguageSwitcher";
 import { SignInButton, SignUpButton, UserButton, useUser } from "@clerk/nextjs";
@@ -35,13 +35,6 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
   // Section links remain in-page on the homepage and point back to the
   // localized homepage from every other route.
   const sectionHref = (id: string) => (isHome ? `#${id}` : `/${locale}#${id}`);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -100,9 +93,6 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
     window.requestAnimationFrame(() => menuButtonRef.current?.focus());
   }, []);
 
-  const handleSignOut = () => {
-    // Clerk handles sign-out via the UserButton component
-  };
 
   return (
     <header
@@ -147,15 +137,15 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
               <SignInButton
                 mode="modal"
               >
-                <span className="rounded-full bg-bone px-4 py-2 text-sm font-semibold text-charcoal transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
-                  {dict.nav.cta}
+                <span className="inline-flex items-center justify-center rounded-full bg-bone px-5 py-2.5 text-sm font-semibold text-charcoal h-11 min-w-[110px] transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
+                  Sign in
                 </span>
               </SignInButton>
               <SignUpButton
                 mode="modal"
               >
-                <span className="inline-flex items-center rounded-full bg-bone px-4 py-2 text-sm font-semibold text-charcoal transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
-                  {dict.nav.cta}
+                <span className="inline-flex items-center justify-center rounded-full bg-bone px-5 py-2.5 text-sm font-semibold text-charcoal h-11 min-w-[110px] transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
+                  Create account
                 </span>
               </SignUpButton>
             </>

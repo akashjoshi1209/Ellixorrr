@@ -19,7 +19,7 @@ export function WhyEllixorrr({ dict }: WhyEllixorrrProps) {
 
       <StaggerContainer staggerDelay={200} startDelay={200} direction="vertical" className="mt-14 grid divide-x divide-y divide-bone/10 overflow-hidden border border-bone/10 bg-bone/10 sm:grid-cols-2">
         {dict.why.items.map((item, index) => (
-          <li key={item.title} className="bg-forest">
+          <div key={item.title} className="bg-forest">
             <div className="flex h-full flex-col gap-3 p-8 transition-colors duration-300 hover:bg-bone/[0.03] md:p-10 text-center">
               <span
                 aria-hidden="true"
@@ -30,7 +30,7 @@ export function WhyEllixorrr({ dict }: WhyEllixorrrProps) {
               <h3 className="display-md max-w-xs text-center mx-auto">{item.title}</h3>
               <p className="text-sm leading-relaxed text-bone/70 text-center">{item.description}</p>
             </div>
-          </li>
+          </div>
         ))}
       </StaggerContainer>
     </SectionShell>

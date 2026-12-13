@@ -14,6 +14,7 @@ import { absoluteRootUrl, absoluteUrl } from "@/lib/site-config";
 import { buildGraph } from "@/lib/structured-data";
 import { Analytics } from "@vercel/analytics/next";
 import { ClerkProvider } from "@clerk/nextjs";
+import { LoadingScreen } from "@/components/threeui/LoadingScreen";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -111,8 +112,10 @@ export default async function LocaleLayout({
         ))}
         <ClerkProvider>
           <MotionProvider>
+            {/* Loading screen - shows while website loads */}
+            <LoadingScreen />
             <SiteHeader locale={locale as Locale} dict={dict} />
-            <main className="flex-1">{children}</main>
+            <main id="main-content" className="flex-1">{children}</main>
           </MotionProvider>
           <SiteFooter locale={locale as Locale} dict={dict} />
         </ClerkProvider>

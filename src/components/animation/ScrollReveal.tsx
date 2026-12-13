@@ -80,7 +80,7 @@ export function ScrollReveal({
   return (
     <div
       ref={ref}
-      className={className}
+      className={`motion-reveal ${className}`}
       style={{
         opacity: isVisible || !once ? 1 : opacity,
         transform: isVisible || !once ? "translateY(0)" : `translateY(${translateY}px)`,
@@ -140,7 +140,7 @@ export function StaggerContainer({
   }, [isVisible, staggerDelay, startDelay, direction]);
 
   return (
-    <div ref={ref} className={className} style={{ opacity: isVisible ? 1 : 0 }}>
+    <div ref={ref} className={`motion-reveal ${className}`} style={{ opacity: isVisible ? 1 : 0 }}>
       {children}
     </div>
   );

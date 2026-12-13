@@ -50,10 +50,10 @@ export function LanguageSwitcher({ locale, label }: LanguageSwitcherProps) {
             hrefLang={l}
             aria-current={active ? "true" : undefined}
             onClick={() => persistLocale(l)}
-            className={`rounded-full px-2.5 py-1 text-xs font-semibold tracking-wide transition-colors duration-200 ${
+            className={`rounded-full px-3 py-2 h-11 min-w-11 font-semibold tracking-wide items-center justify-center transition-colors duration-200 ${
               active
                 ? "bg-bone text-charcoal"
-                : "text-bone/60 hover:text-bone focus-visible:text-bone"
+                : "text-bone/80 hover:text-bone focus-visible:text-bone"
             }`}
           >
             <span aria-hidden="true">{localeShort[l]}</span>

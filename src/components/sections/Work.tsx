@@ -27,7 +27,7 @@ export function Work({ dict }: WorkProps) {
         {dict.work.placeholders.map((project, index) => {
           const isDemo = project.kind === dict.work.placeholders[2].kind;
           return (
-            <li key={project.kind}>
+            <div key={project.kind}>
               <article className="group flex h-full flex-col border border-bone/10 bg-charcoal/40 transition-colors duration-300 hover:border-bone/25">
                 {/* Purposeful placeholder canvas — depth without invented work. */}
                 <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden border-b border-bone/10 bg-forest">
@@ -66,7 +66,7 @@ export function Work({ dict }: WorkProps) {
                   <p className="mt-auto pt-3 text-xs italic text-bone/35">{dict.work.tileNote}</p>
                 </div>
               </article>
-            </li>
+            </div>
           );
         })}
       </StaggerContainer>
