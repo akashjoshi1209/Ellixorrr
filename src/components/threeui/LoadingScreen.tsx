@@ -48,7 +48,13 @@ export function LoadingScreen() {
         />
         <div className={styles.loadingContent}>
           <div className={styles.logo}>
-            <span className={styles.logoMark}>E</span>
+            <img
+              src="/brand/ellixorrr-logo.png"
+              alt=""
+              aria-hidden="true"
+              draggable={false}
+              className={styles.logoMark}
+            />
             <span className={styles.logoText}>ELLIXORRR</span>
           </div>
           <p className={styles.tagline}>Loading...</p>

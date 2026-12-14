@@ -1,22 +1,23 @@
 type LogoMarkProps = {
   className?: string;
+  style?: React.CSSProperties;
 };
 
 /**
- * ELLIXORRR emblem — the approved standalone logo artwork.
- * Served from /ellixorrr-emblem.svg (optimized from the approved source trace;
- * artwork, colors and shapes preserved verbatim). Colors are baked into the
- * artwork, so hover feedback is opacity-based rather than color-based.
+ * ELLIXORRR logo mark (shared by header/footer).
  */
-export function LogoMark({ className }: LogoMarkProps) {
+export function LogoMark({ className, style }: LogoMarkProps) {
   return (
-    // eslint-disable-next-line @next/next/no-img-element -- static SVG asset, intrinsic size known
+    // eslint-disable-next-line @next/next/no-img-element -- static brand asset
     <img
-      src="/ellixorrr-emblem.svg"
+      src="/brand/ellixorrr-logo.png"
       alt=""
       aria-hidden="true"
       draggable={false}
+      width={1168}
+      height={1347}
       className={className}
+      style={style}
     />
   );
 }
@@ -24,17 +25,18 @@ export function LogoMark({ className }: LogoMarkProps) {
 type LogoProps = {
   href: string;
   linkLabel: string;
+  className?: string;
 };
 
 /** Emblem-only logo lockup (header). Links to the localized homepage. */
-export function Logo({ href, linkLabel }: LogoProps) {
+export function Logo({ href, linkLabel, className }: LogoProps) {
   return (
     <a
       href={href}
-      className="group inline-flex items-center"
+      className={`group inline-flex h-10 items-center sm:h-12 ${className || ""}`}
       aria-label={`ELLIXORRR — ${linkLabel}`}
     >
-      <LogoMark className="h-8 w-auto shrink-0 transition-opacity duration-300 group-hover:opacity-80" />
+      <LogoMark className="block h-full w-auto shrink-0 transition-opacity duration-300 group-hover:opacity-80" />
     </a>
   );
 }

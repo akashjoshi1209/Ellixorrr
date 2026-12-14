@@ -66,7 +66,7 @@ export function buildOrganization(locale: Locale) {
     "@type": "Organization",
     name: "ELLIXORRR",
     url: absoluteRootUrl("/"),
-    logo: absoluteRootUrl("/ellixorrr-emblem.svg"),
+    logo: absoluteRootUrl("/brand/ellixorrr-logo.png"),
     email: "ellixorrr@gmail.com",
     telephone: "+919404044607",
     inLanguage: locale,
