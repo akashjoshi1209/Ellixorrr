@@ -1,0 +1,13 @@
+{
+  "items": [
+    { "label": "Home", "href": "/en" },
+    { "label": "Services", "href": "/en/services" },
+    { "label": "About", "href": "/en/about" },
+    { "label": "Work", "href": "/en/work" },
+    { "label": "Contact", "href": "/en/contact" }
+  ],
+  "cta": {
+    "label": "Sign in",
+    "href": "/en/auth/login"
+  }
+}

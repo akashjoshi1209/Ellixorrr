@@ -1,4 +1,4 @@
-/* eslint-disable react-hooks/refs, prefer-const, @typescript-eslint/no-unused-expressions */
+/* eslint-disable react-hooks/refs, @typescript-eslint/no-unused-expressions */
 /**
  * Vendored exact source from ThreeUI Community bundle `emerald-horizon.json`.
  * Source revision: SHA-256 66211b279456

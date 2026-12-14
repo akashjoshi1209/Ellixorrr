@@ -3,13 +3,16 @@
 import * as THREE from "three";
 import { useEffect, useRef } from "react";
 import { usePrefersReducedMotion } from "@/components/motion/usePrefersReducedMotion";
+import { useMediaQuery } from "@/lib/hooks";
 
 interface HeroBackgroundProps {
-  /** Override particle count (default: 800 desktop, 300 mobile) */
+  /** Disable the Three.js background (e.g., on mobile or reduced motion) */
+  disabled?: boolean;
+  /** Override particle count (default: 300 desktop) */
   particleCount?: number;
 }
 
-export function HeroBackground({ particleCount = 800 }: HeroBackgroundProps) {
+export function HeroBackground({ disabled = false, particleCount = 300 }: HeroBackgroundProps) {
   const mountRef = useRef<HTMLDivElement>(null);
   const threeObjectsRef = useRef<{
     scene: THREE.Scene;
@@ -19,23 +22,13 @@ export function HeroBackground({ particleCount = 800 }: HeroBackgroundProps) {
     lines: THREE.LineSegments;
   } | null>(null);
 
-  // SSR-safe: prefersReducedMotion returns false on first render, matching SSR.
   const prefersReducedMotion = usePrefersReducedMotion();
+  const isMobile = useMediaQuery("(max-width: 767px)");
+  const shouldDisable = disabled || isMobile || prefersReducedMotion;
 
-  // The wrapper div is ALWAYS rendered so SSR and first client paint match
-  // (no hydration mismatch). Mobile / reduced-motion simply skips the canvas.
+  // Initialize Three.js objects after mount to avoid Math.random during render
   useEffect(() => {
-    const mount = mountRef.current;
-    if (!mount) return;
-
-    // Mobile / reduced-motion: keep the wrapper, skip the canvas entirely.
-    if (
-      typeof window === "undefined" ||
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
-      window.innerWidth < 768
-    ) {
-      return undefined;
-    }
+    if (typeof window === "undefined" || shouldDisable) return;
 
     // Scene
     const scene = new THREE.Scene();
@@ -54,15 +47,15 @@ export function HeroBackground({ particleCount = 800 }: HeroBackgroundProps) {
     renderer.setSize(window.innerWidth, window.innerHeight);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 
-    // Particles - reduced count on narrow viewports
-    const count = window.innerWidth < 768 ? 300 : particleCount;
+    // Particles - reduced count (300 desktop)
+    const count = particleCount;
     const geometry = new THREE.BufferGeometry();
     const positions = new Float32Array(count * 3);
     const sizes = new Float32Array(count);
     const colors = new Float32Array(count * 3);
 
-    const color1 = new THREE.Color(0xa31c1b); // crimson (brand)
-    const color2 = new THREE.Color(0x06110c); // forest (brand)
+    const color1 = new THREE.Color(0xa31c1b); // crimson
+    const color2 = new THREE.Color(0x06110c); // forest
 
     for (let i = 0; i < count; i++) {
       const radius = 15 + Math.random() * 35;
@@ -95,7 +88,7 @@ export function HeroBackground({ particleCount = 800 }: HeroBackgroundProps) {
       size: 1,
       vertexColors: true,
       transparent: true,
-      opacity: 0.6,
+      opacity: 0.5,
       sizeAttenuation: true,
       blending: THREE.AdditiveBlending,
       depthWrite: false,
@@ -137,7 +130,7 @@ export function HeroBackground({ particleCount = 800 }: HeroBackgroundProps) {
     const lineMaterial = new THREE.LineBasicMaterial({
       color: 0xffffff,
       transparent: true,
-      opacity: 0.05,
+      opacity: 0.03,
       blending: THREE.AdditiveBlending,
       depthWrite: false,
     });
@@ -145,7 +138,10 @@ export function HeroBackground({ particleCount = 800 }: HeroBackgroundProps) {
     const lines = new THREE.LineSegments(lineGeometry, lineMaterial);
     scene.add(lines);
 
-    mount.appendChild(renderer.domElement);
+    const mount = mountRef.current;
+    if (mount) {
+      mount.appendChild(renderer.domElement);
+    }
 
     threeObjectsRef.current = { scene, camera, renderer, particles, lines };
 
@@ -174,7 +170,7 @@ export function HeroBackground({ particleCount = 800 }: HeroBackgroundProps) {
       if (lines) {
         lines.rotation.y = -time * 0.05;
         const lineMaterial = Array.isArray(lines.material) ? lines.material[0] : lines.material;
-        lineMaterial.opacity = 0.03 + Math.sin(time) * 0.02;
+        lineMaterial.opacity = 0.02 + Math.sin(time) * 0.01;
       }
 
       if (camera) {
@@ -197,9 +193,23 @@ export function HeroBackground({ particleCount = 800 }: HeroBackgroundProps) {
 
     window.addEventListener("resize", handleResize);
 
+    // Handle reduced motion changes
+    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const handleReducedMotionChange = () => {
+      if (mediaQuery.matches) {
+        if (frame) cancelAnimationFrame(frame);
+      } else if (!shouldDisable) {
+        frame = requestAnimationFrame(animate);
+      }
+    };
+
+    mediaQuery.addEventListener("change", handleReducedMotionChange);
+
     return () => {
       if (frame) cancelAnimationFrame(frame);
       window.removeEventListener("resize", handleResize);
+      mediaQuery.removeEventListener("change", handleReducedMotionChange);
+      const mount = mountRef.current;
       if (mount && renderer.domElement) {
         mount.removeChild(renderer.domElement);
       }
@@ -209,8 +219,7 @@ export function HeroBackground({ particleCount = 800 }: HeroBackgroundProps) {
       lines?.geometry.dispose();
       (lines?.material as THREE.Material)?.dispose();
     };
-  }, [prefersReducedMotion, particleCount]);
+  }, [shouldDisable, particleCount]);
 
-  // Render wrapper always — mobile / reduced-motion just leaves it empty.
   return <div ref={mountRef} className="absolute inset-0 -z-10" />;
 }

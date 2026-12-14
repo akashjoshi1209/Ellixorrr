@@ -14,7 +14,9 @@ export function WhyEllixorrr({ dict }: WhyEllixorrrProps) {
     <SectionShell id="why" surface="forest" aria-label={dict.why.eyebrow}>
       <ScrollReveal delay={100} translateY={40}>
         <EyebrowRule eyebrow={dict.why.eyebrow} showRule={false} />
-        <h2 className="display-lg mt-6 max-w-3xl">{dict.why.title}</h2>
+        <h2 className="text-3xl md:text-4xl font-display font-semibold tracking-tight mt-6 max-w-3xl">
+          {dict.why.title}
+        </h2>
       </ScrollReveal>
 
       <StaggerContainer staggerDelay={200} startDelay={200} direction="vertical" className="mt-14 grid divide-x divide-y divide-bone/10 overflow-hidden border border-bone/10 bg-bone/10 sm:grid-cols-2">
@@ -27,8 +29,12 @@ export function WhyEllixorrr({ dict }: WhyEllixorrrProps) {
               >
                 {String(index + 1).padStart(2, "0")}
               </span>
-              <h3 className="display-md max-w-xs text-center mx-auto">{item.title}</h3>
-              <p className="text-sm leading-relaxed text-bone/70 text-center">{item.description}</p>
+              <h3 className="text-xl font-display font-semibold tracking-tight max-w-xs text-center mx-auto">
+                {item.title}
+              </h3>
+              <p className="text-sm leading-relaxed text-bone/70 text-center">
+                {item.description}
+              </p>
             </div>
           </div>
         ))}

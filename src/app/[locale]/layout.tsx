@@ -7,7 +7,7 @@ import "../globals.css";
 import { isLocale, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { SiteHeader } from "@/components/nav/SiteHeader";
-import { SiteFooter } from "@/components/sections/SiteFooter";
+import FooterWrapper from "@/sections/footer/FooterWrapper";
 import { MotionProvider } from "@/components/motion/MotionProvider";
 import { GoogleTagManager } from "@next/third-parties/google";
 import { absoluteRootUrl, absoluteUrl } from "@/lib/site-config";
@@ -15,6 +15,7 @@ import { buildGraph } from "@/lib/structured-data";
 import { Analytics } from "@vercel/analytics/next";
 import { ClerkProvider } from "@clerk/nextjs";
 import { LoadingScreen } from "@/components/threeui/LoadingScreen";
+import { TinaCMSProvider } from "@/components/cms/TinaCMSProvider";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -91,7 +92,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir="ltr" className="h-full">
       <body className="flex min-h-full flex-col">
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-bone focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-charcoal">Skip to main content</a>
+      <a href="#main-content" className="skip-link">Skip to main content</a>
         {gtmId && <GoogleTagManager gtmId={gtmId} />}
         <Analytics />
         {/* Structured data — only facts defined by the brief; no invented
@@ -115,9 +116,13 @@ export default async function LocaleLayout({
             {/* Loading screen - shows while website loads */}
             <LoadingScreen />
             <SiteHeader locale={locale as Locale} dict={dict} />
-            <main id="main-content" className="flex-1">{children}</main>
+            <main id="main-content" className="flex-1">
+              <TinaCMSProvider>
+                {children}
+              </TinaCMSProvider>
+            </main>
           </MotionProvider>
-          <SiteFooter locale={locale as Locale} dict={dict} />
+            <FooterWrapper params={params} />
         </ClerkProvider>
         <div className="noise-overlay" aria-hidden="true" />
         {/* Entrance animations start hidden via inline styles; without JS

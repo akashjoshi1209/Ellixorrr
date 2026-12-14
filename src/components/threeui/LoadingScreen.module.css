@@ -37,19 +37,9 @@
 }
 
 .logoMark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
   width: 3.5rem;
   height: 3.5rem;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #a78bfa 0%, #7c3aed 100%);
-  color: #030304;
-  font-size: 1.75rem;
-  font-weight: 700;
-  font-family: "Space Grotesk Variable", "Noto Sans Devanagari Variable", ui-sans-serif, system-ui, sans-serif;
-  letter-spacing: -0.02em;
-  box-shadow: 0 0 32px rgba(167, 139, 250, 0.4);
+  object-fit: contain;
 }
 
 .logoText {
@@ -111,7 +101,6 @@
   .logoMark {
     width: 3rem;
     height: 3rem;
-    font-size: 1.5rem;
   }
 
   .logoText {

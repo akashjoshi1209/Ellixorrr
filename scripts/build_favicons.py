@@ -19,7 +19,7 @@ import io
 ROOT = Path(r"C:\Users\joshi\ellixorrr")
 EMBLEM = ROOT / "brand-assets" / "ellixorrr-emblem.svg"
 APP = ROOT / "src" / "app"
-CHROME = r"C:\Users\joshi\AppData\Local\ms-playwright\chromium-1248\chrome-win64\chrome.exe"
+CHROME = r"C:\Users\joshi\AppData\Local\ms-playwright\chromium-1255\chrome-win64\chrome.exe"
 
 CANVAS = 512
 PLATE_RADIUS = 110

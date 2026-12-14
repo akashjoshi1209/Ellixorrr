@@ -17,7 +17,9 @@ export function Services({ dict }: ServicesProps) {
     <SectionShell id="services" aria-label={dict.services.eyebrow}>
       <ScrollReveal delay={100} translateY={40}>
         <EyebrowRule eyebrow={dict.services.eyebrow} showRule={false} />
-        <h2 className="display-lg mt-6 max-w-3xl">{dict.services.title}</h2>
+        <h2 className="text-3xl md:text-4xl font-display font-semibold tracking-tight mt-6 max-w-3xl">
+          {dict.services.title}
+        </h2>
       </ScrollReveal>
 
       <StaggerContainer staggerDelay={150} startDelay={200} direction="vertical" className="mt-14 border-t border-bone/10">
@@ -37,7 +39,9 @@ export function Services({ dict }: ServicesProps) {
                     className="h-5 w-5 text-bone/50 transition-colors duration-300 group-hover:text-bone"
                     aria-hidden="true"
                   />
-                  <h3 className="display-md">{service.name}</h3>
+                  <h3 className="text-xl font-display font-semibold tracking-tight">
+                    {service.name}
+                  </h3>
                 </div>
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 md:col-span-3">
                   {service.tagline}

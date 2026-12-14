@@ -25,7 +25,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   return (
     <>
-      <Hero dict={dict} />
+      <Hero dict={dict} locale={locale as Locale} />
       <BrandIntro dict={dict} />
       <Services dict={dict} />
       <WhyEllixorrr dict={dict} />

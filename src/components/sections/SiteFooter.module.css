@@ -1,0 +1,245 @@
+.footer {
+  box-sizing: border-box;
+  margin: 0;
+  background: #060b0c;
+  color: #dfdfdf;
+  font-family: "Space Grotesk Variable", "Noto Sans Devanagari Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  isolation: isolate;
+}
+
+.footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1176px;
+  margin: 0 auto;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+/* Upper footer — 4 column grid on desktop */
+.upper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+@media (min-width: 928px) {
+  .upper {
+    grid-template-columns: 150px repeat(3, 1fr);
+    gap: 60px;
+    align-items: start;
+  }
+}
+
+/* Brand emblem */
+.brand {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.emblem {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+@media (max-width: 928px) {
+  .emblem {
+    width: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .emblem {
+    width: 100px;
+  }
+}
+
+/* Information columns */
+.columnsWrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+@media (min-width: 928px) {
+  .columnsWrapper {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+  }
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+@media (max-width: 927px) {
+  .column {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.columnTitle {
+  font-family: "Space Grotesk Variable", "Noto Sans Devanagari Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #dfdfdf;
+  margin: 0 0 20px;
+  line-height: 1.2;
+}
+
+@media (max-width: 927px) {
+  .columnTitle {
+    text-align: center;
+  }
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+@media (max-width: 927px) {
+  .links {
+    align-items: center;
+  }
+}
+
+.link {
+  font-family: "Inter Variable", "Noto Sans Devanagari Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #8c8c8c;
+  transition: color 150ms ease;
+  white-space: nowrap;
+}
+
+.link:hover {
+  color: #f1f0eb;
+}
+
+/* Horizontal divider */
+.divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid rgba(241, 240, 235, 0.1);
+  margin: 0;
+}
+
+/* Lower footer — wordmark + copyright */
+.lower {
+  padding-top: 90px;
+  padding-bottom: 50px;
+  padding-left: 40px;
+  padding-right: 40px;
+  text-align: center;
+}
+
+@media (max-width: 928px) {
+  .lower {
+    padding-top: 70px;
+    padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .lower {
+    padding-top: 60px;
+    padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+.brandCenter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 100%;
+}
+
+.wordmark {
+  font-family: "Space Grotesk Variable", "Noto Sans Devanagari Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(2.75rem, 7.5vw, 6.75rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f1f0eb;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 928px) {
+  .wordmark {
+    font-size: clamp(3rem, 8vw, 4.5rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .wordmark {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+  }
+}
+
+.copyright {
+  font-family: "Inter Variable", "Noto Sans Devanagari Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #8c8c8c;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 928px) {
+  .upper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .brand {
+    justify-content: center;
+  }
+
+  .columnsWrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .upper {
+    gap: 30px;
+  }
+
+  .columnsWrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .emblem {
+    width: 100px;
+  }
+}

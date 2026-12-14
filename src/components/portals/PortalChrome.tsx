@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { EyebrowRule } from "@/components/sections/SectionShell";
+import { Eyebrow } from "@/components/sections/SectionShell";
 type PortalChromeProps = {
   eyebrow: string;
   title: string;
@@ -25,7 +25,7 @@ export function PortalChrome({
       <div aria-hidden="true" className="grid-texture absolute inset-0 opacity-60" />
       <div className="relative mx-auto max-w-7xl px-gutter">
         <div className="border-b border-rule pb-8">
-          <EyebrowRule eyebrow={eyebrow} />
+          <Eyebrow>{eyebrow}</Eyebrow>
           <h1 className="display-md mt-4 max-w-3xl">{title}</h1>
           {description ? (
             <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted">{description}</p>

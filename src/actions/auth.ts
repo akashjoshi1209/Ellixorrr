@@ -30,6 +30,11 @@ import {
   registerSchema,
   resetPasswordSchema,
 } from "@/lib/validations";
+import {
+  checkRateLimit,
+  RATE_LIMITS,
+} from "@/lib/rate-limit";
+import { getClientIpSafe } from "@/lib/rate-limit-server";
 
 /** ------------------------------------------------------------------------
  *  Helpers
@@ -83,6 +88,14 @@ function loginFailurePath(locale: Locale, email: string): string {
 
 export async function loginAction(formData: FormData) {
   const locale = readLocale(formData);
+
+  // Rate limiting by IP
+  const ip = await getClientIpSafe();
+  const rateLimit = checkRateLimit("login", ip, RATE_LIMITS.login.limit, RATE_LIMITS.login.windowMs);
+  if (!rateLimit.allowed) {
+    redirect(feedbackPath(locale, "/auth/login", { error: "rate_limited" }));
+  }
+
   const email = readString(formData, "email");
   const password = readString(formData, "password");
   const redirectTo = readString(formData, "redirectTo");
@@ -131,6 +144,13 @@ export async function loginAction(formData: FormData) {
 
 export async function registerAction(formData: FormData) {
   const locale = readLocale(formData);
+
+  // Rate limiting by IP
+  const ip = await getClientIpSafe();
+  const rateLimit = checkRateLimit("register", ip, RATE_LIMITS.register.limit, RATE_LIMITS.register.windowMs);
+  if (!rateLimit.allowed) {
+    redirect(feedbackPath(locale, "/auth/register", { error: "rate_limited" }));
+  }
 
   const validated = registerSchema.safeParse({
     full_name: readString(formData, "full_name"),
@@ -182,6 +202,13 @@ export async function logoutAction(input?: string | FormData) {
 export async function forgotPasswordAction(formData: FormData) {
   const locale = readLocale(formData);
 
+  // Rate limiting by IP
+  const ip = await getClientIpSafe();
+  const rateLimit = checkRateLimit("forgotPassword", ip, RATE_LIMITS.forgotPassword.limit, RATE_LIMITS.forgotPassword.windowMs);
+  if (!rateLimit.allowed) {
+    redirect(feedbackPath(locale, "/auth/forgot-password", { error: "rate_limited" }));
+  }
+
   const validated = forgotPasswordSchema.safeParse({
     email: readString(formData, "email"),
   });
@@ -218,6 +245,13 @@ export async function forgotPasswordAction(formData: FormData) {
 
 export async function resetPasswordAction(formData: FormData) {
   const locale = readLocale(formData);
+
+  // Rate limiting by IP
+  const ip = await getClientIpSafe();
+  const rateLimit = checkRateLimit("resetPassword", ip, RATE_LIMITS.resetPassword.limit, RATE_LIMITS.resetPassword.windowMs);
+  if (!rateLimit.allowed) {
+    redirect(feedbackPath(locale, "/auth/reset-password", { error: "rate_limited" }));
+  }
 
   const validated = resetPasswordSchema.safeParse({
     password: readString(formData, "password"),
@@ -256,6 +290,13 @@ export async function resetPasswordAction(formData: FormData) {
  * ----------------------------------------------------------------------- */
 
 export async function submitEnquiryAction(formData: FormData) {
+  // Rate limiting by IP
+  const ip = await getClientIpSafe();
+  const rateLimit = checkRateLimit("enquiry", ip, RATE_LIMITS.enquiry.limit, RATE_LIMITS.enquiry.windowMs);
+  if (!rateLimit.allowed) {
+    return { error: "rate_limited" };
+  }
+
   const validated = enquirySchema.safeParse({
     name: readString(formData, "name"),
     email: readString(formData, "email"),

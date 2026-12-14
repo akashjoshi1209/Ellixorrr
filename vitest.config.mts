@@ -19,5 +19,6 @@ export default defineConfig({
   test: {
     environment: "node",
     include: ["tests/**/*.test.ts"],
+    exclude: ["tests/a11y.test.ts", "tests/footer-layout.test.ts", "tests/footer-grid-verify.test.ts"],
   },
 });

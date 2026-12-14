@@ -95,6 +95,8 @@ const CLERK_PUBLIC_ROUTES = new Set([
   "/sign-up",
   "/api/webhook",
   "/api/stripe",
+  "/privacy",
+  "/terms",
 ]);
 
 /**

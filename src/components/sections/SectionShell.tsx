@@ -48,3 +48,13 @@ export function EyebrowRule({ eyebrow, className = "", showRule = true }: Eyebro
     </div>
   );
 }
+
+type EyebrowProps = {
+  children: ReactNode;
+  className?: string;
+};
+
+/** Section label — sentence case, muted, no hairline by default. */
+export function Eyebrow({ children, className = "" }: EyebrowProps) {
+  return <p className={`eyebrow ${className}`}>{children}</p>;
+}

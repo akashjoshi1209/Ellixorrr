@@ -182,6 +182,8 @@ const en = {
       phone: { label: "Phone (optional)", placeholder: "+91 94040 44607" },
       business: { label: "Business (optional)", placeholder: "Your business name" },
       service: { label: "Service required", placeholder: "Select a service" },
+      budget: { label: "Budget range (optional)", placeholder: "Select budget range" },
+      timeline: { label: "Timeline (optional)", placeholder: "Select timeline" },
       description: { label: "Project description", placeholder: "Tell us about your project..." },
       submit: "Send enquiry",
       sending: "Sending…",
@@ -407,6 +409,202 @@ const en = {
       enquiry_status_updated: "Enquiry status updated.",
       project_update_created: "Project update added.",
     },
+  },
+  privacy: {
+    meta: {
+      title: "Privacy Policy",
+      description: "How Ellixorrr collects, uses, and protects your personal information.",
+    },
+    eyebrow: "Privacy Policy",
+    title: "Privacy Policy",
+    intro: "Last updated: December 2026",
+    sections: [
+      {
+        title: "1. Information We Collect",
+        content: [
+          "We collect information you provide directly to us, such as when you fill out a contact form, request a quote, or communicate with us. This may include your name, email address, phone number, business name, and project details.",
+          "We automatically collect certain information when you visit our website, including your IP address, browser type, operating system, referring URLs, and pages viewed. We use cookies and similar technologies for this purpose.",
+        ],
+      },
+      {
+        title: "2. How We Use Your Information",
+        content: [
+          "To respond to your enquiries and provide information about our services.",
+          "To send you project updates, invoices, and other communications related to our work together.",
+          "To improve our website, services, and customer experience.",
+          "To comply with legal obligations and protect our rights.",
+        ],
+      },
+      {
+        title: "3. Information Sharing",
+        content: [
+          "We do not sell your personal information to third parties.",
+          "We may share your information with trusted service providers who help us operate our business (e.g., hosting, analytics, email delivery), subject to confidentiality obligations.",
+          "We may disclose information if required by law or to protect our legal rights.",
+        ],
+      },
+      {
+        title: "4. Data Retention",
+        content: [
+          "We retain personal information only as long as necessary for the purposes described in this policy, or as required by law.",
+          "Enquiry data is retained for 3 years. Project data is retained for the duration of the engagement plus 7 years for legal compliance.",
+        ],
+      },
+      {
+        title: "5. Your Rights",
+        content: [
+          "You may request access to, correction of, or deletion of your personal data.",
+          "You may object to or restrict processing of your data.",
+          "You may request data portability.",
+          "To exercise these rights, contact us at ellixorrr@gmail.com.",
+        ],
+      },
+      {
+        title: "6. Security",
+        content: [
+          "We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.",
+          "All data is transmitted over HTTPS and stored in encrypted databases.",
+        ],
+      },
+      {
+        title: "7. Cookies and Tracking",
+        content: [
+          "We use essential cookies for site functionality and analytics cookies to understand how visitors use our site. You can manage cookie preferences in your browser settings.",
+        ],
+      },
+      {
+        title: "8. International Transfers",
+        content: [
+          "Your data may be transferred to and processed in countries other than your own. We ensure appropriate safeguards are in place, such as Standard Contractual Clauses.",
+        ],
+      },
+      {
+        title: "9. Changes to This Policy",
+        content: [
+          "We may update this policy from time to time. The updated version will be posted on this page with a revised date.",
+        ],
+      },
+      {
+        title: "10. Contact Us",
+        content: [
+          "For privacy questions or to exercise your rights, contact us at:",
+          "Ellixorrr — ellixorrr@gmail.com",
+        ],
+        list: [
+          "ellixorrr@gmail.com",
+        ],
+      },
+    ],
+    contact: "For privacy questions, contact us at ellixorrr@gmail.com",
+  },
+  terms: {
+    meta: {
+      title: "Terms of Service",
+      description: "Terms and conditions for using Ellixorrr's services and website.",
+    },
+    eyebrow: "Terms of Service",
+    title: "Terms of Service",
+    intro: "Last updated: December 2026",
+    sections: [
+      {
+        title: "1. Agreement to Terms",
+        content: [
+          "By accessing or using Ellixorrr's website and services, you agree to be bound by these Terms of Service. If you do not agree, please do not use our services.",
+        ],
+      },
+      {
+        title: "2. Services",
+        content: [
+          "Ellixorrr provides websites, applications, automations, and custom solutions. The specific scope, deliverables, timeline, and pricing for each engagement are defined in a separate project agreement or statement of work.",
+        ],
+      },
+      {
+        title: "3. Enquiries and Project Initiation",
+        content: [
+          "Submitting an enquiry does not create a contractual obligation. We will review your enquiry and respond with a proposed scope, timeline, and pricing. A project begins only after both parties sign a project agreement and any required deposit is received.",
+        ],
+      },
+      {
+        title: "4. Client Responsibilities",
+        content: [
+          "Provide accurate, complete, and timely information required for the project.",
+          "Grant necessary access to systems, accounts, and stakeholders.",
+          "Review and approve deliverables in a timely manner.",
+          "Pay invoices according to the agreed payment schedule.",
+        ],
+      },
+      {
+        title: "5. Intellectual Property",
+        content: [
+          "Upon full payment, all custom work product (code, designs, documentation) created specifically for you is assigned to you. Ellixorrr retains rights to its proprietary frameworks, libraries, and methodologies. Third-party components are governed by their respective licenses.",
+        ],
+      },
+      {
+        title: "6. Confidentiality",
+        content: [
+          "Both parties agree to keep confidential information (business plans, technical data, customer data, pricing) confidential and not disclose it to third parties without prior written consent, except as required by law.",
+        ],
+      },
+      {
+        title: "7. Data Protection",
+        content: [
+          "Personal data is processed in accordance with our Privacy Policy. We implement appropriate security measures to protect personal data. Data processing agreements are available upon request.",
+        ],
+      },
+      {
+        title: "8. Warranties and Disclaimers",
+        content: [
+          "We warrant that our services will be performed in a professional and workmanlike manner. To the maximum extent permitted by law, we disclaim all other warranties, express or implied. We do not guarantee uninterrupted or error-free service.",
+        ],
+      },
+      {
+        title: "9. Limitation of Liability",
+        content: [
+          "To the maximum extent permitted by law, Ellixorrr's total liability shall not exceed the total fees paid by the client in the 12 months preceding the claim. We are not liable for indirect, incidental, special, or consequential damages.",
+        ],
+      },
+      {
+        title: "10. Indemnification",
+        content: [
+          "You agree to indemnify and hold Ellixorrr harmless from claims arising from your use of our services, your content, or your breach of these terms.",
+        ],
+      },
+      {
+        title: "11. Term and Termination",
+        content: [
+          "These terms remain in effect until terminated by either party. Either party may terminate with 30 days' written notice. Upon termination, you must pay for all work completed up to the termination date.",
+        ],
+      },
+      {
+        title: "12. Force Majeure",
+        content: [
+          "Neither party is liable for failure to perform due to events beyond reasonable control (natural disasters, war, strikes, government actions, pandemics).",
+        ],
+      },
+      {
+        title: "13. Governing Law and Dispute Resolution",
+        content: [
+          "These terms are governed by the laws of India. Disputes will be resolved through good-faith negotiation, then binding arbitration in Mumbai under the Arbitration and Conciliation Act, 1996.",
+        ],
+      },
+      {
+        title: "14. General Provisions",
+        content: [
+          "These terms constitute the entire agreement between you and Ellixorrr. If any provision is unenforceable, the remainder continues in effect. Waiver of any breach does not waive future breaches.",
+        ],
+      },
+      {
+        title: "15. Contact",
+        content: [
+          "For questions about these terms, contact us at:",
+          "Ellixorrr — ellixorrr@gmail.com",
+        ],
+        list: [
+          "ellixorrr@gmail.com",
+        ],
+      },
+    ],
+    contact: "For questions about these terms, contact us at ellixorrr@gmail.com",
   },
 };
 

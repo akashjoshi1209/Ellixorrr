@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "number": "01",
+      "icon": "globe",
+      "title": "Websites",
+      "category": "Business & e-commerce",
+      "description": "Fast, well-structured websites and online stores that load quickly, rank properly and turn visitors into enquiries and orders."
+    },
+    {
+      "number": "02",
+      "icon": "app-window",
+      "title": "Applications",
+      "category": "Custom-built software",
+      "description": "Applications shaped around your operations - portals, dashboards and internal tools - instead of forcing your process into someone else's box."
+    },
+    {
+      "number": "03",
+      "icon": "workflow",
+      "title": "Automations",
+      "category": "Workflows & AI agents",
+      "description": "Workflow automation and AI agents that quietly take over repetitive work - follow-ups, data entry, reporting - so your team can focus on customers."
+    },
+    {
+      "number": "04",
+      "icon": "blocks",
+      "title": "Custom Solutions",
+      "category": "Everything, connected",
+      "description": "When one tool isn't enough, we combine websites, applications and automations into a single system built around your exact requirements."
+    }
+  ]
+}

@@ -5,9 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { Mail, Phone, Smartphone } from "lucide-react";
 import { EyebrowRule } from "@/components/sections/SectionShell";
 import { submitEnquiryAction } from "@/actions/auth";
-import { SubmitButton } from "@/components/ui/SubmitButton";
 import { FeedbackBanner } from "@/components/ui/FeedbackBanner";
-import { ScrollReveal, StaggerContainer } from "@/components/animation/ScrollReveal";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/types";
 import type { ErrorCode, SuccessCode } from "@/lib/feedback";
@@ -16,14 +14,8 @@ const WHATSAPP_NUMBER = "919404044607";
 const EMAIL_ADDRESS = "ellixorrr@gmail.com";
 const PHONE_NUMBER = "+919404044607";
 
-type ContactCTAProps = {
-  dict: Dictionary;
-  locale: Locale;
-};
-
 const SERVICES = ["Websites", "Applications", "Automations", "Custom Solutions"];
 
-/** Client-side validation mirroring the Zod rules in src/lib/validations.ts */
 function validateForm(
   formData: FormData,
   dict: Dictionary,
@@ -71,7 +63,24 @@ function validateForm(
   return errors;
 }
 
-export function ContactCTA({ dict, locale }: ContactCTAProps) {
+function ContactMethod({ icon: Icon, label, value, href }: { icon: React.ComponentType<React.SVGProps<SVGSVGElement>>; label: string; value: string; href: string }) {
+  return (
+    <a
+      href={href}
+      className="flex flex-col gap-3 p-8 border border-bone/10 bg-charcoal/40 rounded-md transition-colors hover:border-bone/25 hover:bg-charcoal/60"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <Icon className="h-5 w-5 text-crimson" aria-hidden="true" />
+      <h3 className="text-xl font-display font-semibold tracking-tight">
+        {label}
+      </h3>
+      <p className="text-sm text-bone/60">{value}</p>
+    </a>
+  );
+}
+
+export function ContactCTA({ dict, locale }: { dict: Dictionary; locale: Locale }) {
   const searchParams = useSearchParams();
   const error = searchParams.get("error") || undefined;
   const message = searchParams.get("message") || undefined;
@@ -109,11 +118,11 @@ export function ContactCTA({ dict, locale }: ContactCTAProps) {
 
       setIsSubmitting(true);
       try {
-        const result = await submitEnquiryAction(formData);
-        if ("error" in result) {
-          setSubmissionError(result.error as ErrorCode);
-        } else {
-          setSubmissionSuccess(result.success as SuccessCode);
+        const result = await submitEnquiryAction(formData) as { error?: ErrorCode; success?: SuccessCode };
+        if (result.error) {
+          setSubmissionError(result.error);
+        } else if (result.success) {
+          setSubmissionSuccess(result.success);
           formRef.current.reset();
           setErrors({});
         }
@@ -132,168 +141,107 @@ export function ContactCTA({ dict, locale }: ContactCTAProps) {
     >
       <div aria-hidden="true" className="absolute inset-0 forest-glow [--glow-x:20%] [--glow-y:100%]" />
       <div className="relative mx-auto max-w-7xl px-gutter py-28 md:py-40">
-        <ScrollReveal delay={100} translateY={40}>
-          <EyebrowRule eyebrow={dict.contact.eyebrow} showRule={false} />
-          <h2 className="display-lg mt-6 max-w-4xl">{dict.contact.title}</h2>
-          <p className="mt-8 max-w-xl text-base leading-relaxed text-bone/70">
-            {dict.contact.body}
-          </p>
-        </ScrollReveal>
-
-        <StaggerContainer staggerDelay={150} startDelay={200} direction="vertical" className="mt-14 grid gap-6 md:grid-cols-3">
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex flex-col gap-3 p-8 border border-bone/10 bg-charcoal/40 rounded-md transition-colors hover:border-bone/25 hover:bg-charcoal/60"
-          >
-            <Smartphone className="h-5 w-5 text-crimson" aria-hidden="true" />
-            <h3 className="display-md">{dict.contact.whatsapp.label}</h3>
-            <p className="text-sm text-bone/60">{dict.contact.whatsapp.number}</p>
-          </a>
-          <a
-            href={mailtoUrl}
-            className="flex flex-col gap-3 p-8 border border-bone/10 bg-charcoal/40 rounded-md transition-colors hover:border-bone/25 hover:bg-charcoal/60"
-          >
-            <Mail className="h-5 w-5 text-crimson" aria-hidden="true" />
-            <h3 className="display-md">{dict.contact.email.label}</h3>
-            <p className="text-sm text-bone/60">{dict.contact.email.address}</p>
-          </a>
-          <a
+        <div className="mt-14 grid gap-6 md:grid-cols-3">
+          <ContactMethod
+            icon={Smartphone}
+            label={dict.contact.whatsapp.label}
+            value={dict.contact.whatsapp.number}
+            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(dict.contact.whatsapp.message)}`}
+          />
+          <ContactMethod
+            icon={Mail}
+            label={dict.contact.email.label}
+            value={dict.contact.email.address}
+            href={`mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent(dict.contact.email.subject)}`}
+          />
+          <ContactMethod
+            icon={Phone}
+            label={dict.contact.phone.label}
+            value={dict.contact.phone.number}
             href={`tel:${PHONE_NUMBER}`}
-            className="flex flex-col gap-3 p-8 border border-bone/10 bg-charcoal/40 rounded-md transition-colors hover:border-bone/25 hover:bg-charcoal/60"
-          >
-            <Phone className="h-5 w-5 text-crimson" aria-hidden="true" />
-            <h3 className="display-md">{dict.contact.phone.label}</h3>
-            <p className="text-sm text-bone/60">{dict.contact.phone.number}</p>
-          </a>
-        </StaggerContainer>
+          />
+        </div>
 
-        <ScrollReveal delay={300} translateY={40} className="mt-14 max-w-4xl">
-          <h3 className="display-md mb-6">{dict.contact.form.title}</h3>
-          <FeedbackBanner dict={dict} error={error || submissionError} success={message || submissionSuccess} />
-          <form ref={formRef} onSubmit={handleSubmit} noValidate>
-            <input type="hidden" name="locale" value={locale} />
-            <div className="space-y-5">
+        <div className="mt-14 max-w-4xl">
+          <h2 className="text-3xl md:text-4xl font-display font-semibold tracking-tight mb-6">
+            {dict.contact.title}
+          </h2>
+          <FeedbackBanner dict={dict} error={null} success={null} />
+          <div className="space-y-5">
+            <div>
+              <label
+                htmlFor="contact-name"
+                className="block text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 mb-1"
+              >
+                {dict.contact.form.name.label}
+              </label>
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                autoComplete="name"
+                required
+                className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20"
+                placeholder={dict.contact.form.name.placeholder}
+                aria-required="true"
+                defaultValue=""
+              />
+            </div>
+            <div>
+              <label
+                htmlFor="contact-email"
+                className="block text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 mb-1"
+              >
+                {dict.contact.form.email.label}
+              </label>
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                autoComplete="email"
+                required
+                className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20"
+                placeholder={dict.contact.form.email.placeholder}
+                aria-required="true"
+                defaultValue=""
+              />
+            </div>
+            <div className="grid gap-4 md:grid-cols-2">
               <div>
                 <label
-                  htmlFor="contact-name"
+                  htmlFor="contact-phone"
                   className="block text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 mb-1"
                 >
-                  {dict.contact.form.name.label}
+                  {dict.contact.form.phone.label}
                 </label>
                 <input
-                  id="contact-name"
-                  name="name"
+                  id="contact-phone"
+                  name="phone"
+                  type="tel"
+                  autoComplete="tel"
+                  className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20"
+                  placeholder={dict.contact.form.phone.placeholder}
+                  defaultValue=""
+                />
+              </div>
+              <div>
+                <label
+                  htmlFor="contact-business"
+                  className="block text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 mb-1"
+                >
+                  {dict.contact.form.business.label}
+                </label>
+                <input
+                  id="contact-business"
+                  name="business_name"
                   type="text"
-                  autoComplete="name"
-                  required
+                  autoComplete="organization"
                   className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20"
-                  placeholder={dict.contact.form.name.placeholder}
-                  aria-required="true"
-                  aria-describedby={errors.name ? "contact-name-error" : undefined}
-                  onChange={() => clearFieldError("name")}
+                  placeholder={dict.contact.form.business.placeholder}
                   defaultValue=""
                 />
-                {errors.name && (
-                  <p
-                    id="contact-name-error"
-                    className="mt-1 text-sm text-crimson/70"
-                    role="alert"
-                  >
-                    {errors.name}
-                  </p>
-                )}
               </div>
-              <div>
-                <label
-                  htmlFor="contact-email"
-                  className="block text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 mb-1"
-                >
-                  {dict.contact.form.email.label}
-                </label>
-                <input
-                  id="contact-email"
-                  name="email"
-                  type="email"
-                  autoComplete="email"
-                  required
-                  className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20"
-                  placeholder={dict.contact.form.email.placeholder}
-                  aria-required="true"
-                  aria-describedby={errors.email ? "contact-email-error" : undefined}
-                  onChange={() => clearFieldError("email")}
-                  defaultValue=""
-                />
-                {errors.email && (
-                  <p
-                    id="contact-email-error"
-                    className="mt-1 text-sm text-crimson/70"
-                    role="alert"
-                  >
-                    {errors.email}
-                  </p>
-                )}
-              </div>
-              <div className="grid gap-4 md:grid-cols-2">
-                <div>
-                  <label
-                    htmlFor="contact-phone"
-                    className="block text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 mb-1"
-                  >
-                    {dict.contact.form.phone.label}
-                  </label>
-                  <input
-                    id="contact-phone"
-                    name="phone"
-                    type="tel"
-                    autoComplete="tel"
-                    className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20"
-                    placeholder={dict.contact.form.phone.placeholder}
-                    aria-describedby={errors.phone ? "contact-phone-error" : undefined}
-                    onChange={() => clearFieldError("phone")}
-                    defaultValue=""
-                  />
-                  {errors.phone && (
-                    <p
-                      id="contact-phone-error"
-                      className="mt-1 text-sm text-crimson/70"
-                      role="alert"
-                    >
-                      {errors.phone}
-                    </p>
-                  )}
-                </div>
-                <div>
-                  <label
-                    htmlFor="contact-business"
-                    className="block text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 mb-1"
-                  >
-                    {dict.contact.form.business.label}
-                  </label>
-                  <input
-                    id="contact-business"
-                    name="business_name"
-                    type="text"
-                    autoComplete="organization"
-                    className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20"
-                    placeholder={dict.contact.form.business.placeholder}
-                    aria-describedby={errors.business_name ? "contact-business-error" : undefined}
-                    onChange={() => clearFieldError("business_name")}
-                    defaultValue=""
-                  />
-                  {errors.business_name && (
-                    <p
-                      id="contact-business-error"
-                      className="mt-1 text-sm text-crimson/70"
-                      role="alert"
-                    >
-                      {errors.business_name}
-                    </p>
-                  )}
-                </div>
-              </div>
-              <div>
+              <div className="md:col-span-2">
                 <label
                   htmlFor="contact-service"
                   className="block text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 mb-1"
@@ -304,29 +252,17 @@ export function ContactCTA({ dict, locale }: ContactCTAProps) {
                   id="contact-service"
                   name="service_type"
                   required
-                  className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20 bg-charcoal"
-                  aria-describedby={errors.service_type ? "contact-service-error" : undefined}
-                  onChange={() => clearFieldError("service_type")}
+                  className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20"
+                  aria-required="true"
                   defaultValue=""
                 >
                   <option value="">{dict.contact.form.service.placeholder}</option>
-                  {SERVICES.map((service) => (
-                    <option key={service} value={service}>
-                      {service}
-                    </option>
+                  {SERVICES.map((s) => (
+                    <option key={s} value={s}>{s}</option>
                   ))}
                 </select>
-                {errors.service_type && (
-                  <p
-                    id="contact-service-error"
-                    className="mt-1 text-sm text-crimson/70"
-                    role="alert"
-                  >
-                    {errors.service_type}
-                  </p>
-                )}
               </div>
-              <div>
+              <div className="md:col-span-2">
                 <label
                   htmlFor="contact-description"
                   className="block text-xs font-semibold uppercase tracking-[0.18em] text-bone/50 mb-1"
@@ -336,30 +272,23 @@ export function ContactCTA({ dict, locale }: ContactCTAProps) {
                 <textarea
                   id="contact-description"
                   name="project_description"
-                  rows={5}
                   required
+                  rows={5}
                   className="w-full rounded border px-3 py-2 text-sm focus-visible:border-crimson focus-visible:outline-none transition-colors border-bone/20"
                   placeholder={dict.contact.form.description.placeholder}
-                  aria-describedby={errors.project_description ? "contact-description-error" : undefined}
-                  onChange={() => clearFieldError("project_description")}
+                  aria-required="true"
                   defaultValue=""
                 />
-                {errors.project_description && (
-                  <p
-                    id="contact-description-error"
-                    className="mt-1 text-sm text-crimson/70"
-                    role="alert"
-                  >
-                    {errors.project_description}
-                  </p>
-                )}
               </div>
-              <SubmitButton isSubmitting={isSubmitting}>
-                {dict.contact.form.submit}
-              </SubmitButton>
             </div>
-          </form>
-        </ScrollReveal>
+            <button type="button" className="w-full md:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-bone px-6 py-3 text-sm font-semibold text-charcoal transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
+              {dict.contact.form.submit}
+              <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 9l3 3m0 0l-3 3m3-3H8" />
+              </svg>
+            </button>
+          </div>
+        </div>
       </div>
     </section>
   );

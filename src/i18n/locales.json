@@ -1,0 +1,14 @@
+{
+  "locales": ["en", "hi", "mr"],
+  "defaultLocale": "en",
+  "localeNames": {
+    "en": "English",
+    "hi": "हिन्दी",
+    "mr": "मराठी"
+  },
+  "localeShort": {
+    "en": "EN",
+    "hi": "हिं",
+    "mr": "मर"
+  }
+}

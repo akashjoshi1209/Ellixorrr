@@ -1,79 +1,89 @@
 "use client";
 
+import Link from "next/link";
+import dynamic from "next/dynamic";
 import { ArrowUpRight } from "lucide-react";
-import { HeroEntrance } from "@/components/motion/HeroEntrance";
-import { HeroBackground } from "@/components/three/animations/HeroBackground";
-import { MagneticButton } from "@/components/animation/MagneticButton";
+import { usePrefersReducedMotion } from "@/components/motion/usePrefersReducedMotion";
+import { useMediaQuery } from "@/lib/hooks";
 import type { Dictionary } from "@/i18n/types";
+import type { Locale } from "@/i18n/config";
 
 type HeroProps = {
   dict: Dictionary;
+  locale: Locale;
 };
 
-/**
- * Hero — business-outcome headline, supporting description and the two CTAs.
- * Features Three.js particle background and anime.js entrance animations.
- * Headline is visible immediately; animations respect prefers-reduced-motion.
- */
-export function Hero({ dict }: HeroProps) {
+const HeroBackground = dynamic(
+  () => import("@/components/three/animations/HeroBackground").then((mod) => mod.HeroBackground),
+  { ssr: false }
+);
+
+export function Hero({ dict, locale }: HeroProps) {
+  const prefersReducedMotion = usePrefersReducedMotion();
+  const isMobile = useMediaQuery("(max-width: 767px)");
+
   return (
     <section
       id="home"
       aria-label={dict.hero.eyebrow}
-      className="relative flex min-h-svh flex-col justify-start overflow-hidden"
-      style={{
-        background: "linear-gradient(155deg, #000001 20%, #04160F 65%, #A21C1F 100%)",
-      }}
+      className="hero-section hero-gradient relative"
+      suppressHydrationWarning
     >
-      {/* Three.js animated background — disabled on mobile and when reduced motion */} <HeroBackground />
-      {/* Decorative layer: fine grid + forest atmosphere */}
+      {/* Background decorative layers */}
       <div aria-hidden="true" className="absolute inset-0 grid-texture" />
       <div
         aria-hidden="true"
-        className="absolute inset-0 forest-glow [--glow-x:78%] [--glow-y:8%]"
+        className="absolute inset-0 forest-glow"
+        style={{ "--glow-x": "78%", "--glow-y": "8%" } as React.CSSProperties}
       />
+      <div aria-hidden="true" className="absolute inset-0 crimson-glow" />
+
+      {/* Three.js animated background — disabled on mobile and when reduced motion */}
+      {!prefersReducedMotion && !isMobile && (
+        <HeroBackground particleCount={200} />
+      )}
 
       {/* Content */}
-      <div className="relative mx-auto w-full max-w-7xl px-gutter pb-16 pt-24 md:pb-24 md:pt-32">
-        <h1 className="display-xl mt-8 max-w-5xl">
-          {/* First line visible immediately */}
-          <span className="block flex items-center gap-4">
-            <span style={{ color: "#c93534" }}>Earn</span>
-            <span>more.</span>
-          </span>
-          {/* Second line with subtle entrance */}
-          <HeroEntrance delay={0.12}>
+      <div className="hero-container">
+        <div className="hero-content-wrapper">
+          <h1 className="hero-headline">
+            <span className="block flex items-center gap-4">
+              <span className="crimson">Earn</span>
+              <span>more.</span>
+            </span>
             <span className="mt-1 block flex items-center gap-4">
               <span>Run</span>
-              <span style={{ color: "#c93534" }}>simpler.</span>
+              <span className="green">simpler.</span>
             </span>
-          </HeroEntrance>
-        </h1>
+          </h1>
 
-        <HeroEntrance delay={0.2}>
-          <p className="mt-8 max-w-xl text-base leading-relaxed text-bone/70 md:text-lg">
+          <p className="hero-description">
             {dict.hero.description}
           </p>
-        </HeroEntrance>
 
-        <HeroEntrance delay={0.28}>
-          <div className="mt-10 flex flex-wrap items-center gap-4">
-            <MagneticButton
-              href="#contact"
-              className="rounded-full bg-bone px-6 py-3 text-sm font-semibold text-charcoal transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone"
-              strength={0.2}
+          <div className="hero-cta-group">
+            <Link
+              href={`/${locale}/contact`}
+              className="btn btn-primary"
             >
               {dict.hero.ctaPrimary}
-              <ArrowUpRight className="h-4 w-4 ml-2" aria-hidden="true" />
-            </MagneticButton>
-            <a
-              href="#services"
-              className="inline-flex items-center gap-2 rounded-full border border-bone/20 px-6 py-3 text-sm font-semibold text-bone transition-colors duration-200 hover:border-bone/50 focus-visible:border-bone/50"
+              <ArrowUpRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+            </Link>
+            <Link
+              href={`/${locale}/services`}
+              className="btn btn-secondary"
             >
               {dict.hero.ctaSecondary}
-            </a>
+            </Link>
           </div>
-        </HeroEntrance>
+        </div>
+      </div>
+
+      {/* Subtle scroll indicator */}
+      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce text-bone/40">
+        <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+        </svg>
       </div>
     </section>
   );

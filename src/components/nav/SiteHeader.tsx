@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X, User } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
 import { LanguageSwitcher } from "@/components/nav/LanguageSwitcher";
-import { SignInButton, SignUpButton, UserButton, useUser } from "@clerk/nextjs";
+import { SignInButton, UserButton, useUser } from "@clerk/nextjs";
 import type { Dictionary } from "@/i18n/types";
 import type { Locale } from "@/i18n/config";
 
@@ -93,25 +93,24 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
     window.requestAnimationFrame(() => menuButtonRef.current?.focus());
   }, []);
 
-
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${
+      className={`site-header fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
         scrolled || open
-          ? "border-b border-rule bg-charcoal/90"
-          : "border-b border-transparent"
-      } ${scrolled && !open ? "backdrop-blur-sm" : ""}`}
+          ? "scrolled"
+          : ""
+      }`}
     >
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-gutter md:h-20">
-        <Logo href={`/${locale}`} linkLabel={dict.nav.home} />
+      <div className="site-header-inner">
+        <Logo href={`/${locale}`} linkLabel={dict.nav.home} className="site-header-logo" />
 
         {/* Desktop navigation */}
-        <nav aria-label={dict.nav.primary} className="hidden items-center gap-7 lg:flex">
+        <nav aria-label={dict.nav.primary} className="site-header-nav hidden items-center gap-7 lg:flex">
           {sectionLinks.map(({ id, key }) => (
             <a
               key={id}
               href={sectionHref(id)}
-              className="text-sm text-bone transition-colors duration-200 hover:text-crimson-bright focus-visible:text-crimson-bright"
+              className="text-sm font-medium text-bone transition-colors duration-200 hover:text-crimson-bright focus-visible:text-crimson-bright"
             >
               {dict.nav[key]}
             </a>
@@ -119,7 +118,7 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
         </nav>
 
         <div className="hidden items-center gap-4 lg:flex">
-          <LanguageSwitcher locale={locale} label={dict.nav.language} />
+          <LanguageSwitcher locale={locale} label={dict.nav.language} className="site-header-lang" />
 
           {isLoaded && isSignedIn ? (
             <>
@@ -133,22 +132,11 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
               <UserButton />
             </>
           ) : (
-            <>
-              <SignInButton
-                mode="modal"
-              >
-                <span className="inline-flex items-center justify-center rounded-full bg-bone px-5 py-2.5 text-sm font-semibold text-charcoal h-11 min-w-[110px] transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
-                  Sign in
-                </span>
-              </SignInButton>
-              <SignUpButton
-                mode="modal"
-              >
-                <span className="inline-flex items-center justify-center rounded-full bg-bone px-5 py-2.5 text-sm font-semibold text-charcoal h-11 min-w-[110px] transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
-                  Create account
-                </span>
-              </SignUpButton>
-            </>
+            <SignInButton mode="modal">
+              <span className="inline-flex items-center justify-center rounded-full bg-bone px-5 py-2.5 text-sm font-semibold text-charcoal h-11 min-w-[110px] transition-colors duration-200 hover:bg-crimson hover:text-bone focus-visible:bg-crimson focus-visible:text-bone">
+                Sign in
+              </span>
+            </SignInButton>
           )}
         </div>
 
@@ -161,7 +149,7 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? dict.nav.closeMenu : dict.nav.openMenu}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-md text-bone transition-colors hover:text-crimson-bright"
+            className="site-header-mobile-trigger inline-flex h-11 w-11 items-center justify-center rounded-md text-bone transition-colors hover:text-crimson-bright"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -173,12 +161,12 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
         <div
           ref={drawerRef}
           id="mobile-nav"
-          className="fixed inset-0 top-0 z-40 bg-forest lg:hidden"
+          className="site-header-drawer fixed inset-0 top-0 z-40 bg-forest lg:hidden open"
           role="dialog"
           aria-modal="true"
           aria-label={dict.nav.mobile}
         >
-          <div className="flex h-16 items-center justify-between px-gutter md:h-20">
+          <div className="site-header-drawer-header flex h-14 items-center justify-between px-gutter md:h-16">
             <Logo href={`/${locale}`} linkLabel={dict.nav.home} />
             <button
               type="button"
@@ -189,7 +177,7 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
               <X className="h-5 w-5" />
             </button>
           </div>
-          <nav className="mt-6 flex flex-col px-gutter" aria-label={dict.nav.mobile}>
+          <nav className="site-header-drawer-nav mt-6 flex flex-col px-gutter" aria-label={dict.nav.mobile}>
             {sectionLinks.map(({ id, key }, index) => (
               <a
                 key={id}
@@ -202,7 +190,7 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
               </a>
             ))}
           </nav>
-          <div className="mt-8 flex flex-col gap-6 px-gutter">
+          <div className="site-header-drawer-footer mt-8 flex flex-col gap-6 px-gutter">
             <LanguageSwitcher locale={locale} label={dict.nav.languageMobile} />
 
             {isLoaded && isSignedIn ? (

@@ -16,7 +16,9 @@ export function BrandIntro({ dict }: BrandIntroProps) {
         <div className="md:col-span-7">
           <ScrollReveal delay={100} translateY={40}>
             <EyebrowRule eyebrow={dict.intro.eyebrow} showRule={false} />
-            <h2 className="display-lg mt-6 max-w-3xl">{dict.intro.title}</h2>
+            <h2 className="text-3xl md:text-4xl font-display font-semibold tracking-tight mt-6 max-w-3xl">
+              {dict.intro.title}
+            </h2>
           </ScrollReveal>
         </div>
         <div className="md:col-span-5 md:pt-2">

@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { EyebrowRule } from "@/components/sections/SectionShell";
+import { Eyebrow } from "@/components/sections/SectionShell";
 
 type AuthShellProps = {
   label: string;
@@ -34,7 +34,7 @@ export function AuthShell({
         <div className="dossier-panel mx-auto max-w-md p-7 md:p-10">
           <div className="mb-8 border-b border-rule pb-8">
             <div className="flex items-center justify-between gap-4">
-              <EyebrowRule eyebrow={label} />
+              <Eyebrow>{label}</Eyebrow>
               {icon ? (
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-rule-strong bg-crimson/10 text-crimson-bright [&>svg]:h-4 [&>svg]:w-4">
                   {icon}

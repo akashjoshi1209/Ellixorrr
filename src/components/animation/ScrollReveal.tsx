@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import * as anime from "animejs";
 
 const { animate, stagger } = anime;
@@ -41,31 +41,12 @@ export function ScrollReveal({
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting && (!animatedRef.current || !once)) {
+          if (entry.isIntersecting && (
+            !animatedRef.current || !once
+          )) {
             animatedRef.current = true;
             setIsVisible(true);
-
-            animate(entry.target, {
-              translateY: [translateY, 0],
-              opacity: [opacity, 1],
-              duration,
-              easing,
-              delay,
-            });
-
-            if (once) {
-              observer.unobserve(entry.target);
-            }
-          } else if (!once && !entry.isIntersecting && animatedRef.current) {
-            // Reset for re-animation
-            animate(entry.target, {
-              translateY: [0, translateY],
-              opacity: [1, opacity],
-              duration: 300,
-              easing: "easeInExpo",
-            });
-            animatedRef.current = false;
-            setIsVisible(false);
+            if (once) observer.unobserve(element);
           }
         });
       },
@@ -73,17 +54,19 @@ export function ScrollReveal({
     );
 
     observer.observe(element);
-
     return () => observer.disconnect();
-  }, [delay, translateY, opacity, duration, easing, threshold, rootMargin, once]);
+  }, [once, threshold, rootMargin]);
 
   return (
     <div
       ref={ref}
-      className={`motion-reveal ${className}`}
+      className={className}
       style={{
         opacity: isVisible || !once ? 1 : opacity,
         transform: isVisible || !once ? "translateY(0)" : `translateY(${translateY}px)`,
+        transition: isVisible
+          ? `opacity ${duration}ms ${easing} ${delay}ms, transform ${duration}ms ${easing} ${delay}ms`
+          : "none",
       }}
     >
       {children}
@@ -102,9 +85,8 @@ interface StaggerContainerProps {
 export function StaggerContainer({
   children,
   className = "",
-  staggerDelay = 100,
+  staggerDelay = 150,
   startDelay = 0,
-  direction = "vertical",
 }: StaggerContainerProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
@@ -116,18 +98,9 @@ export function StaggerContainer({
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting && !isVisible) {
-            setIsVisible(true);
-
-            const childElements = Array.from(element.children);
-            animate(childElements, {
-              translateY: direction === "vertical" ? [40, 0] : 0,
-              translateX: direction === "horizontal" ? [40, 0] : 0,
-              opacity: [0, 1],
-              duration: 700,
-              easing: "easeOutExpo",
-              delay: stagger(staggerDelay, { start: startDelay }),
-            });
+          if (entry.isIntersecting) {
+            setTimeout(() => setIsVisible(true), startDelay);
+            observer.unobserve(element);
           }
         });
       },
@@ -135,13 +108,30 @@ export function StaggerContainer({
     );
 
     observer.observe(element);
-
     return () => observer.disconnect();
-  }, [isVisible, staggerDelay, startDelay, direction]);
+  }, [startDelay]);
 
   return (
-    <div ref={ref} className={`motion-reveal ${className}`} style={{ opacity: isVisible ? 1 : 0 }}>
-      {children}
+    <div ref={ref} className={className} style={{ opacity: isVisible ? 1 : 0 }}>
+      {React.Children.map(children, (child, index) => {
+        if (!React.isValidElement(child)) return child;
+        const typedChild = child as React.ReactElement<{ className?: string; style?: React.CSSProperties }>;
+        return React.cloneElement(typedChild, {
+          className: `${(typedChild.props.className || "")} stagger-item`,
+          style: {
+            ...typedChild.props.style,
+            transitionDelay: `${startDelay + index * staggerDelay}ms`,
+          },
+        });
+      })}
     </div>
   );
+}
+
+export function Reveal({ children, className = "", delay = 0, translateY = 20 }: ScrollRevealProps) {
+  return <ScrollReveal delay={delay} translateY={translateY} className={className}>{children}</ScrollReveal>;
+}
+
+export function RevealStagger({ children, className = "", staggerDelay = 60, startDelay = 0 }: StaggerContainerProps) {
+  return <StaggerContainer staggerDelay={staggerDelay} startDelay={startDelay} className={className}>{children}</StaggerContainer>;
 }

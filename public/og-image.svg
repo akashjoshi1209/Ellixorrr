@@ -1,57 +1,81 @@
-<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
     <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#000001"/>
-      <stop offset="50%" style="stop-color:#04160F"/>
+      <stop offset="65%" style="stop-color:#04160F"/>
       <stop offset="100%" style="stop-color:#A21C1F"/>
     </linearGradient>
-    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#f1f0eb"/>
-      <stop offset="50%" style="stop-color:#a31c1b"/>
-      <stop offset="100%" style="stop-color:#2ecc71"/>
+    <linearGradient id="crimsonGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c93534"/>
+      <stop offset="100%" style="stop-color:#a31c1b"/>
     </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
   
   <!-- Background -->
   <rect width="1200" height="630" fill="url(#bgGradient)"/>
   
   <!-- Subtle grid pattern -->
-  <g opacity="0.03" stroke="#f1f0eb" stroke-width="1">
-    <line x1="0" y1="0" x2="1200" y2="630"/>
-    <line x1="0" y1="630" x2="1200" y2="0"/>
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#f1f0eb" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="630" fill="url(#grid)"/>
   </g>
   
-  <!-- Decorative elements -->
-  <circle cx="900" cy="100" r="200" fill="#a31c1b" opacity="0.1"/>
-  <circle cx="300" cy="530" r="150" fill="#2ecc71" opacity="0.08"/>
+  <!-- Radial glow -->
+  <ellipse cx="936" cy="50" rx="400" ry="200" fill="#a31c1b" opacity="0.15" filter="url(#glow)"/>
   
-  <!-- Logo mark -->
-  <g transform="translate(100, 120)">
-    <path d="M0,80 C0,35.8 35.8,0 80,0 L80,80 Z" fill="none" stroke="#f1f0eb" stroke-width="4"/>
-    <text x="40" y="55" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="#f1f0eb" text-anchor="middle">E</text>
+  <!-- Content -->
+  <g transform="translate(120, 180)">
+    <!-- Logo/Emblem -->
+    <svg width="100" height="100" viewBox="0 0 100 100">
+      <defs>
+        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#c93534"/>
+          <stop offset="100%" style="stop-color:#a31c1b"/>
+        </linearGradient>
+      </defs>
+      <circle cx="50" cy="50" r="45" fill="url(#logoGradient)"/>
+      <text x="50" y="62" font-family="Space Grotesk, sans-serif" font-size="28" font-weight="700" fill="#f1f0eb" text-anchor="middle" letter-spacing="-0.02em">E</text>
+    </svg>
+    
+    <!-- Headline -->
+    <text x="140" y="50" font-family="Space Grotesk, sans-serif" font-size="48" font-weight="600" fill="#f1f0eb" letter-spacing="-0.02em">
+      <tspan x="0" dy="0">Earn more.</tspan>
+      <tspan x="0" dy="60" fill="#c93534">Run simpler.</tspan>
+    </text>
+    
+    <!-- Description -->
+    <text x="140" y="160" font-family="Inter, sans-serif" font-size="20" font-weight="400" fill="#f1f0eb" opacity="0.8" width="500">
+      <tspan x="0" dy="0">Ellixorrr builds websites, applications,</tspan>
+      <tspan x="0" dy="28">automations &amp; custom solutions around</tspan>
+      <tspan x="0" dy="28">how your business actually works.</tspan>
+    </text>
+    
+    <!-- CTAs -->
+    <g transform="translate(140, 240)">
+      <!-- Primary CTA -->
+      <rect x="0" y="0" width="280" height="56" rx="28" fill="url(#crimsonGradient)" filter="url(#glow)"/>
+      <text x="140" y="37" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#f1f0eb" text-anchor="middle">Start a project →</text>
+    </g>
+    
+    <g transform="translate(140, 320)">
+      <!-- Secondary CTA -->
+      <rect x="0" y="0" width="220" height="56" rx="28" fill="none" stroke="#f1f0eb" stroke-width="2" rx="28"/>
+      <text x="110" y="37" font-family="Inter, sans-serif" font-size="16" font-weight="500" fill="#f1f0eb" text-anchor="middle">Explore services</text>
+    </g>
   </g>
   
-  <!-- Brand name -->
-  <text x="100" y="220" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="#f1f0eb" letter-spacing="0.18em">ELLIXORRR</text>
+  <!-- Brand mark at bottom -->
+  <text x="600" y="590" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="600" fill="#f1f0eb" opacity="0.4" text-anchor="middle" letter-spacing="0.3em">ELLIXORRR</text>
   
-  <!-- Tagline -->
-  <text x="100" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#f1f0eb" fill-opacity="0.55" letter-spacing="0.22em">SAAS &amp; TECHNOLOGY AGENCY</text>
-  
-  <!-- Main headline -->
-  <text x="100" y="360" font-family="system-ui, sans-serif" font-size="56" font-weight="700" fill="url(#textGradient)" line-height="1.1">
-    <tspan x="100" dy="0">Earn more.</tspan>
-    <tspan x="100" dy="64">Run simpler.</tspan>
-  </text>
-  
-  <!-- Description -->
-  <text x="100" y="460" font-family="system-ui, sans-serif" font-size="18" fill="#f1f0eb" fill-opacity="0.7" width="400">
-    Ellixorrr builds websites, applications, automations and custom solutions around how your business actually works.
-  </text>
-  
-  <!-- CTA -->
-  <rect x="100" y="510" width="280" height="56" rx="28" fill="#f1f0eb"/>
-  <text x="240" y="548" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#171717" text-anchor="middle">Start a project</text>
-  
-  <!-- Bottom attribution -->
-  <text x="100" y="590" font-family="system-ui, sans-serif" font-size="12" fill="#f1f0eb" fill-opacity="0.4" letter-spacing="0.28em">ELLIXORRR</text>
+  <!-- Subtle noise overlay -->
+  <rect width="1200" height="630" opacity="0.02" fill="url(data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E)"/>
 </svg>

@@ -16,7 +16,9 @@ export function Process({ dict }: ProcessProps) {
         <div className="md:col-span-4">
           <ScrollReveal delay={100} translateY={40}>
             <EyebrowRule eyebrow={dict.process.eyebrow} showRule={false} />
-            <h2 className="display-lg mt-6">{dict.process.title}</h2>
+            <h2 className="text-3xl md:text-4xl font-display font-semibold tracking-tight mt-6">
+              {dict.process.title}
+            </h2>
           </ScrollReveal>
         </div>
 
@@ -31,7 +33,9 @@ export function Process({ dict }: ProcessProps) {
                 {String(index + 1).padStart(2, "0")}
               </span>
               <div>
-                <h3 className="display-md">{step.title}</h3>
+                <h3 className="text-xl font-display font-semibold tracking-tight">
+                  {step.title}
+                </h3>
                 <p className="mt-3 max-w-lg text-sm leading-relaxed text-bone/70">
                   {step.description}
                 </p>

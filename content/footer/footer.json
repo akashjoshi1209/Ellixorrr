@@ -1,0 +1,29 @@
+{
+  "columns": {
+    "resources": {
+      "title": "Resources",
+      "links": [
+        { "label": "Services", "href": "/services" },
+        { "label": "About", "href": "/about" },
+        { "label": "Work", "href": "/work" },
+        { "label": "Contact", "href": "/contact" }
+      ]
+    },
+    "company": {
+      "title": "Company",
+      "links": [
+        { "label": "Privacy Policy", "href": "/privacy" },
+        { "label": "Terms of Service", "href": "/terms" }
+      ]
+    },
+    "connect": {
+      "title": "Connect",
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/ellixorrr", "external": true },
+        { "label": "X / Twitter", "href": "https://x.com/ellixorrr", "external": true },
+        { "label": "LinkedIn", "href": "https://linkedin.com/company/ellixorrr", "external": true }
+      ]
+    }
+  },
+  "copyright": "© 2026 ELLIXORRR. All rights reserved."
+}
